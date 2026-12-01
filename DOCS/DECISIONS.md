@@ -35,4 +35,15 @@ Decisions for `india-protected-areas-api`. Written before the code that follows 
 
 ## 2026-12-01 — Quality Gates & Verification Audit (Stage 4d & 4e)
 
-- `prod-bug-auditor` attempt 1: STARTED (fixing `kaziranga-national-park` -> `kaziranga-national-park-core` and `AS01` -> `AS02` in portal presets/examples/guides caught by §4e Playwright)
+- **`no-ai-slop` attempt 1: PASS** (Field Conservation Gazette palette `#F7F7F2` / `#1E4D3B` / `#9C4A1A` / `#2B5B75`, `Fraunces` + `Plus Jakarta Sans` + `JetBrains Mono`, zero eyebrow labels, zero centered hero stack, zero emoji icons, `0px` horizontal overflow on desktop & mobile, immutable domain entities).
+- **`no-ai-slop-writing` attempt 1: PASS** (audited `README.md`, `guidesData.js`, `DocsPage.jsx`, `pageMeta.js`; zero banned phrases, active voice, concrete dataset counts and CC0-1.0 attribution).
+- **`security-review` attempt 1: PASS** (`app.disable('x-powered-by')`, `X-Content-Type-Options: nosniff`, `cors({ origin: '*' })`, `express-rate-limit` `100 req / 15 min / IP`, `Cache-Control: no-store` on `/health`/429/500, `/guides/:id` regex `^[a-z0-9-]+$`, `PlaygroundPage` `sanitizeRelativePath`, zero secrets committed).
+- **`prod-bug-auditor` attempt 1: PASS** (fixed `kaziranga-national-park` -> `kaziranga-national-park-core` and `AS01` -> `AS02` in `PlaygroundPage.jsx`, `DocsPage.jsx`, `HomePage.jsx`, and `guidesData.js` caught by §4e Playwright; 8-dimension scorecard: Security Pass, Error Handling & Resilience Pass, Observability Pass, Test Coverage & CI Pass, Scalability/Performance Pass, Deployment Hygiene Pass, Data Integrity Pass, Docs/Operability Pass; 0 remaining defects).
+- **Verification & Pipeline Probes:**
+  - `npm run verify`: PASS (`11/11` ingest+backend tests across 4 suites, `4/4` frontend tests, `1/1` dist build test, `verify:seo` `8 pages from the sitemap, 0 errors, 0 warnings`).
+  - `manifest.js validate`: `valid: E:\OSC\api-projects\projects\india-protected-areas-api\api.json`.
+  - Offline/local probes: `portal-routing-config` PASS, `docs-route-parity` PASS (`11` documented paths match `9` routes), `guide-claims` PASS, `unknown-path-json-404` PASS, `api-never-html` PASS (`10` API routes).
+- **Live Local Runtime & Chromium Playwright (`§4e`):**
+  - Protocol checks: `GET /` (`200` JSON or HTML by `Accept`, `CORS *`, `nosniff`), `GET /health` (`200`, `Cache-Control: no-store`), `GET /v1/areas?limit=9999` (`400`), `GET /v1/states/ZZ` (`404`), `GET /v1/missing` (`404` JSON), `GET /__missing_page__` (`404` HTML), plus `9/9` guide API URLs (`200` JSON).
+  - Headless Chromium Playwright (`1280x800` desktop & `390x844` mobile) across all 8 routes + 404: `0px` horizontal overflow everywhere, `0` console/page/HTTP errors, interactive flows verified on `/` (`Shravathy pa-662 Area N/A`), `/playground` (`HTTP 200 • 4 ms`), `/guides` navigation, and `/status` (`Operational`, `1` CC0 source row).
+- **Pending (Stage 5+):** Live deployment (Vercel), post-deploy `run-checks.js --stage production` + `prod-site-auditor`, `firecrawl-monitor`, and `public-apis` PR submission (stopped at `prod-audit-passed` per `api-idea-scout` §5).

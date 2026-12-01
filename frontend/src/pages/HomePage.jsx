@@ -239,7 +239,7 @@ export default function HomePage() {
               className="text-input"
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder="e.g. kaziranga, tiger, AS01, western ghats"
+              placeholder="e.g. kaziranga, tiger, AS02, western ghats"
             />
           </div>
           <CustomSelect

@@ -26,7 +26,7 @@ const ROUTES = [
   {
     method: 'GET',
     path: '/v1/areas/:id',
-    summary: 'Single protected area dossier by id (pa-651), unique slug (kaziranga-national-park), or unique WII code (LD01).',
+    summary: 'Single protected area dossier by id (pa-651), unique slug (kaziranga-national-park-core), or unique WII code (LD01).',
     params: ':id (record id, unique slug, or unique WII code)',
   },
   {
@@ -117,7 +117,7 @@ export default function DocsPage() {
         <div className="snippets-stack">
           <CodeSnippet
             label="cURL — Kaziranga National Park"
-            code={`curl "${origin}/v1/areas/kaziranga-national-park"`}
+            code={`curl "${origin}/v1/areas/kaziranga-national-park-core"`}
           />
           <CodeSnippet
             label="JavaScript (fetch) — Largest Parks & Sanctuaries in Karnataka"

@@ -96,7 +96,7 @@ export const GUIDES = [
       {
         heading: 'Resolving Unique vs Shared WII Codes on /v1/areas/:id',
         content:
-          'Most reserves carry a unique Wildlife Institute of India code such as LD01 (Dr. Salim Ali Pitti Bird Sanctuary) or AS01 (Kaziranga), which /v1/areas/:id resolves directly alongside id (pa-651) and slug. Where the GatiShakti shapefile reuses a code across split sub-units (such as AP08 or MH12), /v1/areas/:id returns 404 AMBIGUOUS_WII_CODE listing the exact id and slug choices.',
+          'Most reserves carry a unique Wildlife Institute of India code such as LD01 (Dr. Salim Ali Pitti Bird Sanctuary) or AS02 (Kaziranga), which /v1/areas/:id resolves directly alongside id (pa-651) and slug. Where the GatiShakti shapefile reuses a code across split sub-units (such as AP08 or MH12), /v1/areas/:id returns 404 AMBIGUOUS_WII_CODE listing the exact id and slug choices.',
         code: 'curl "https://india-protected-areas-api.vercel.app/v1/areas/LD01"',
       },
     ],

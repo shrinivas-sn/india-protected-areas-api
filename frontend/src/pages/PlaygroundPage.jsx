@@ -5,7 +5,7 @@ import JsonViewer from '../components/JsonViewer.jsx';
 import { useOrigin } from '../lib/site.jsx';
 
 const ENDPOINT_PRESETS = [
-  { value: '/v1/areas/kaziranga-national-park', label: 'GET /v1/areas/:id (Kaziranga National Park)' },
+  { value: '/v1/areas/kaziranga-national-park-core', label: 'GET /v1/areas/:id (Kaziranga National Park)' },
   { value: '/v1/areas/kanha-national-park', label: 'GET /v1/areas/:id (Kanha — Core+Buffer merged)' },
   { value: '/v1/areas/pa-662', label: 'GET /v1/areas/:id (pa-662 Shravathy — null missing area)' },
   {
