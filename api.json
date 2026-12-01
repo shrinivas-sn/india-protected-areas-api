@@ -1,0 +1,40 @@
+{
+  "manifest_version": 1,
+  "slug": "india-protected-areas",
+  "name": "India Protected Areas & Wildlife Directory API",
+  "one_liner": "Free, keyless REST API for India's National Parks and Wildlife Sanctuaries (PM GatiShakti / MoEFCC via Bharatlas, CC0-1.0)",
+  "category": "Environment",
+  "repo": null,
+  "source": {
+    "name": "PM GatiShakti / Ministry of Environment, Forest and Climate Change (MoEFCC) via Bharatlas (gs_wildlife)",
+    "url": "https://bharatlas.com/view/gs_wildlife",
+    "license": "CC0-1.0 Public Domain (https://creativecommons.org/publicdomain/zero/1.0/) with attribution to MoEFCC, PM GatiShakti, WII, DataMeet, and Bharatlas"
+  },
+  "not_provided": [
+    "Conservation Reserves, Community Reserves, and Biosphere Reserves (v1 is scoped to National Parks and Wildlife Sanctuaries)",
+    "Standalone Project Tiger core/buffer boundary tables outside National Park and Wildlife Sanctuary records",
+    "Full polygon GeoJSON boundary geometries (v1 exposes latitude/longitude centroids and area metadata)"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": null,
+    "api_base_url": null,
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [],
+  "submission": {
+    "terms": [
+      "india national parks api",
+      "india wildlife sanctuaries",
+      "india protected areas",
+      "moefcc gatishakti wildlife"
+    ],
+    "targets": []
+  }
+}
