@@ -32,3 +32,7 @@ Decisions for `india-protected-areas-api`. Written before the code that follows 
   - Typography: `Fraunces` (headings), `Plus Jakarta Sans` (body), `JetBrains Mono` (`tabular-nums` coordinates, area sq km, WII codes, SHA-256). Light-mode only, zero eyebrow labels, zero centered hero stack, zero emoji icons, max 110ms transitions disabled under `prefers-reduced-motion`.
 - **Manifest (`api.json`):** `deploy.*` is `null`, `repo` is `null`, `routes` is `[]`, and `submission.targets` is `[]` pre-deploy.
 - **Implementation Workflow Choice (Stage 4b/4c):** Executing directly via TDD (`superpowers:test-driven-development`) inside `E:\OSC\api-projects\projects\india-protected-areas-api\` with strict `npm run verify`, §4d quality gates, and §4e local HTTP + Chromium Playwright verification.
+
+## 2026-12-01 — Quality Gates & Verification Audit (Stage 4d & 4e)
+
+- `prod-bug-auditor` attempt 1: STARTED (fixing `kaziranga-national-park` -> `kaziranga-national-park-core` and `AS01` -> `AS02` in portal presets/examples/guides caught by §4e Playwright)
