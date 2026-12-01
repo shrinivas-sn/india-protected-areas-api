@@ -1,0 +1,16 @@
+name: ingest-check
+on:
+  schedule:
+    - cron: '15 4 1 * *'
+  workflow_dispatch:
+
+jobs:
+  check-upstream:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check upstream CC0 Bharatlas gs_wildlife digest
+        run: node ingest/ingest.js --check-only

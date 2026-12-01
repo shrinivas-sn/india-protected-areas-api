@@ -1,0 +1,20 @@
+[
+  {
+    "id": "national_park",
+    "label": "National Park",
+    "description": "Areas notified under Section 35 of the Wild Life (Protection) Act, 1972.",
+    "count": 95
+  },
+  {
+    "id": "wildlife_sanctuary",
+    "label": "Wildlife Sanctuary",
+    "description": "Areas notified under Section 18/26A of the Wild Life (Protection) Act, 1972.",
+    "count": 554
+  },
+  {
+    "id": "national_park_and_sanctuary",
+    "label": "National Park & Sanctuary",
+    "description": "Areas carrying dual National Park and Wildlife Sanctuary designation in the PM GatiShakti layer.",
+    "count": 4
+  }
+]

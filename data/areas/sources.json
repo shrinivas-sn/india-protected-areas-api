@@ -1,0 +1,18 @@
+[
+  {
+    "id": "bharatlas-gs-wildlife",
+    "title": "Wildlife Sanctuaries + National Parks (PM GatiShakti / MoEFCC Snapshot 2024)",
+    "provider": "Bharatlas / DataMeet (PM GatiShakti india_sanctuary_nationalpark_final)",
+    "api_url": "https://bharatlas.com/api/v1/layers/gs_wildlife/query?limit=2000",
+    "view_url": "https://bharatlas.com/view/gs_wildlife",
+    "mirror_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/forests",
+    "copyright_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "wii_copyright_url": "https://wii.gov.in/copyright-policy",
+    "license": "CC0-1.0 Public Domain",
+    "raw_feature_count": 665,
+    "deduplicated_area_count": 653,
+    "bytes": 967827,
+    "sha256": "27853377b396206f45600d2abe6f8c7efd1cabf61c117d9a7b896662a48993c6",
+    "fetched_at": "2026-12-01T10:31:51.893Z"
+  }
+]

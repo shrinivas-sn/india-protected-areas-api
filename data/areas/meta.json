@@ -1,0 +1,30 @@
+{
+  "dataset": "PM GatiShakti / MoEFCC National Parks & Wildlife Sanctuaries (gs_wildlife)",
+  "snapshot_year": 2024,
+  "fetched_at": "2026-12-01T10:31:51.893Z",
+  "license": {
+    "short": "CC0-1.0",
+    "name": "CC0-1.0 Public Domain",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "view_url": "https://bharatlas.com/view/gs_wildlife",
+    "wii_copyright_url": "https://wii.gov.in/copyright-policy"
+  },
+  "attribution": "Source: Ministry of Environment, Forest and Climate Change (MoEFCC) & PM GatiShakti (india_sanctuary_nationalpark_final) via Bharatlas / DataMeet (CC0-1.0), incorporating Wildlife Institute of India (WII) PA codes.",
+  "scope": "Covers 653 deduplicated National Parks and Wildlife Sanctuaries (from 665 PM GatiShakti / Bharatlas gs_wildlife features) across 36 Indian States/UTs with centroids, WII codes, gazette metadata, area (sq km), biogeographic zones, and visitor access details.",
+  "not_provided": [
+    "Conservation Reserves, Community Reserves, and Biosphere Reserves (v1 is scoped to National Parks and Wildlife Sanctuaries)",
+    "Standalone Project Tiger core/buffer boundary tables outside National Park and Wildlife Sanctuary records",
+    "Full polygon GeoJSON boundary geometries (v1 exposes latitude/longitude centroids and area metadata)"
+  ],
+  "counts": {
+    "areas": 653,
+    "raw_features": 665,
+    "states": 36,
+    "national_parks": 95,
+    "wildlife_sanctuaries": 554,
+    "dual_designation": 4,
+    "biogeographic_zones": 10,
+    "areas_with_known_area": 643,
+    "total_known_area_sqkm": 152865.95
+  }
+}

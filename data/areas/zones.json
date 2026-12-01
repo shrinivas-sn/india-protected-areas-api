@@ -1,0 +1,68 @@
+[
+  {
+    "id": "trans-himalaya",
+    "label": "Trans-Himalaya",
+    "wii_zone_number": 1,
+    "count": 6
+  },
+  {
+    "id": "himalaya",
+    "label": "Himalaya",
+    "wii_zone_number": 2,
+    "count": 80
+  },
+  {
+    "id": "desert",
+    "label": "Desert",
+    "wii_zone_number": 3,
+    "count": 8
+  },
+  {
+    "id": "semi-arid",
+    "label": "Semi-Arid",
+    "wii_zone_number": 4,
+    "count": 63
+  },
+  {
+    "id": "western-ghats",
+    "label": "Western Ghats",
+    "wii_zone_number": 5,
+    "count": 81
+  },
+  {
+    "id": "deccan-peninsula",
+    "label": "Deccan Peninsula",
+    "wii_zone_number": 6,
+    "count": 112
+  },
+  {
+    "id": "gangetic-plain",
+    "label": "Gangetic Plain",
+    "wii_zone_number": 7,
+    "count": 92
+  },
+  {
+    "id": "coasts",
+    "label": "Coasts",
+    "wii_zone_number": 8,
+    "count": 36
+  },
+  {
+    "id": "north-east",
+    "label": "North-East",
+    "wii_zone_number": 9,
+    "count": 57
+  },
+  {
+    "id": "islands",
+    "label": "Islands",
+    "wii_zone_number": 10,
+    "count": 96
+  },
+  {
+    "id": "unspecified",
+    "label": "Unspecified in Source",
+    "wii_zone_number": null,
+    "count": 22
+  }
+]
