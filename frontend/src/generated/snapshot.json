@@ -1,0 +1,2678 @@
+{
+  "meta": {
+    "dataset": "PM GatiShakti / MoEFCC National Parks & Wildlife Sanctuaries (gs_wildlife)",
+    "snapshot_year": 2024,
+    "fetched_at": "2026-12-01T10:31:51.893Z",
+    "license": {
+      "short": "CC0-1.0",
+      "name": "CC0-1.0 Public Domain",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "view_url": "https://bharatlas.com/view/gs_wildlife",
+      "wii_copyright_url": "https://wii.gov.in/copyright-policy"
+    },
+    "attribution": "Source: Ministry of Environment, Forest and Climate Change (MoEFCC) & PM GatiShakti (india_sanctuary_nationalpark_final) via Bharatlas / DataMeet (CC0-1.0), incorporating Wildlife Institute of India (WII) PA codes.",
+    "scope": "Covers 653 deduplicated National Parks and Wildlife Sanctuaries (from 665 PM GatiShakti / Bharatlas gs_wildlife features) across 36 Indian States/UTs with centroids, WII codes, gazette metadata, area (sq km), biogeographic zones, and visitor access details.",
+    "not_provided": [
+      "Conservation Reserves, Community Reserves, and Biosphere Reserves (v1 is scoped to National Parks and Wildlife Sanctuaries)",
+      "Standalone Project Tiger core/buffer boundary tables outside National Park and Wildlife Sanctuary records",
+      "Full polygon GeoJSON boundary geometries (v1 exposes latitude/longitude centroids and area metadata)"
+    ],
+    "counts": {
+      "areas": 653,
+      "raw_features": 665,
+      "states": 36,
+      "national_parks": 95,
+      "wildlife_sanctuaries": 554,
+      "dual_designation": 4,
+      "biogeographic_zones": 10,
+      "areas_with_known_area": 643,
+      "total_known_area_sqkm": 152865.95
+    }
+  },
+  "states": [
+    {
+      "state_code": "AN",
+      "slug": "andaman-and-nicobar-islands",
+      "name": "Andaman & Nicobar Islands",
+      "area_count": 97,
+      "national_park_count": 6,
+      "wildlife_sanctuary_count": 91,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 95,
+      "total_known_area_sqkm": 1515.53
+    },
+    {
+      "state_code": "AP",
+      "slug": "andhra-pradesh",
+      "name": "Andhra Pradesh",
+      "area_count": 20,
+      "national_park_count": 3,
+      "wildlife_sanctuary_count": 17,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 18,
+      "total_known_area_sqkm": 6798.42
+    },
+    {
+      "state_code": "AR",
+      "slug": "arunachal-pradesh",
+      "name": "Arunachal Pradesh",
+      "area_count": 13,
+      "national_park_count": 1,
+      "wildlife_sanctuary_count": 12,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 13,
+      "total_known_area_sqkm": 8019.95
+    },
+    {
+      "state_code": "AS",
+      "slug": "assam",
+      "name": "Assam",
+      "area_count": 24,
+      "national_park_count": 6,
+      "wildlife_sanctuary_count": 18,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 24,
+      "total_known_area_sqkm": 4039.74
+    },
+    {
+      "state_code": "BR",
+      "slug": "bihar",
+      "name": "Bihar",
+      "area_count": 13,
+      "national_park_count": 0,
+      "wildlife_sanctuary_count": 12,
+      "dual_designation_count": 1,
+      "areas_with_known_area": 13,
+      "total_known_area_sqkm": 2719.84
+    },
+    {
+      "state_code": "CG",
+      "slug": "chhattisgarh",
+      "name": "Chhattisgarh",
+      "area_count": 10,
+      "national_park_count": 2,
+      "wildlife_sanctuary_count": 8,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 10,
+      "total_known_area_sqkm": 3739.76
+    },
+    {
+      "state_code": "CH",
+      "slug": "chandigarh",
+      "name": "Chandigarh",
+      "area_count": 1,
+      "national_park_count": 0,
+      "wildlife_sanctuary_count": 1,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 1,
+      "total_known_area_sqkm": 25.98
+    },
+    {
+      "state_code": "DL",
+      "slug": "delhi",
+      "name": "Delhi",
+      "area_count": 1,
+      "national_park_count": 0,
+      "wildlife_sanctuary_count": 1,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 1,
+      "total_known_area_sqkm": 27.82
+    },
+    {
+      "state_code": "DN",
+      "slug": "dadra-and-nagar-haveli",
+      "name": "Dadra & Nagar Haveli",
+      "area_count": 1,
+      "national_park_count": 0,
+      "wildlife_sanctuary_count": 1,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 1,
+      "total_known_area_sqkm": 92.17
+    },
+    {
+      "state_code": "GA",
+      "slug": "goa",
+      "name": "Goa",
+      "area_count": 7,
+      "national_park_count": 1,
+      "wildlife_sanctuary_count": 6,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 7,
+      "total_known_area_sqkm": 754.96
+    },
+    {
+      "state_code": "GJ",
+      "slug": "gujarat",
+      "name": "Gujarat",
+      "area_count": 28,
+      "national_park_count": 4,
+      "wildlife_sanctuary_count": 24,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 28,
+      "total_known_area_sqkm": 18251.96
+    },
+    {
+      "state_code": "HP",
+      "slug": "himachal-pradesh",
+      "name": "Himachal Pradesh",
+      "area_count": 31,
+      "national_park_count": 5,
+      "wildlife_sanctuary_count": 26,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 31,
+      "total_known_area_sqkm": 8236.25
+    },
+    {
+      "state_code": "HR",
+      "slug": "haryana",
+      "name": "Haryana",
+      "area_count": 11,
+      "national_park_count": 2,
+      "wildlife_sanctuary_count": 9,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 10,
+      "total_known_area_sqkm": 389.11
+    },
+    {
+      "state_code": "JH",
+      "slug": "jharkhand",
+      "name": "Jharkhand",
+      "area_count": 11,
+      "national_park_count": 1,
+      "wildlife_sanctuary_count": 10,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 11,
+      "total_known_area_sqkm": 2169.33
+    },
+    {
+      "state_code": "JK",
+      "slug": "jammu-and-kashmir",
+      "name": "Jammu & Kashmir",
+      "area_count": 19,
+      "national_park_count": 4,
+      "wildlife_sanctuary_count": 15,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 19,
+      "total_known_area_sqkm": 2517.76
+    },
+    {
+      "state_code": "KA",
+      "slug": "karnataka",
+      "name": "Karnataka",
+      "area_count": 40,
+      "national_park_count": 5,
+      "wildlife_sanctuary_count": 35,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 39,
+      "total_known_area_sqkm": 11019.59
+    },
+    {
+      "state_code": "KL",
+      "slug": "kerala",
+      "name": "Kerala",
+      "area_count": 23,
+      "national_park_count": 5,
+      "wildlife_sanctuary_count": 18,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 23,
+      "total_known_area_sqkm": 2364.38
+    },
+    {
+      "state_code": "LA",
+      "slug": "ladakh",
+      "name": "Ladakh",
+      "area_count": 3,
+      "national_park_count": 1,
+      "wildlife_sanctuary_count": 2,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 3,
+      "total_known_area_sqkm": 12350
+    },
+    {
+      "state_code": "LD",
+      "slug": "lakshadweep",
+      "name": "Lakshadweep",
+      "area_count": 1,
+      "national_park_count": 0,
+      "wildlife_sanctuary_count": 1,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 1,
+      "total_known_area_sqkm": 0.01
+    },
+    {
+      "state_code": "MH",
+      "slug": "maharashtra",
+      "name": "Maharashtra",
+      "area_count": 56,
+      "national_park_count": 6,
+      "wildlife_sanctuary_count": 50,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 55,
+      "total_known_area_sqkm": 8927
+    },
+    {
+      "state_code": "ML",
+      "slug": "meghalaya",
+      "name": "Meghalaya",
+      "area_count": 6,
+      "national_park_count": 2,
+      "wildlife_sanctuary_count": 4,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 6,
+      "total_known_area_sqkm": 361.59
+    },
+    {
+      "state_code": "MN",
+      "slug": "manipur",
+      "name": "Manipur",
+      "area_count": 8,
+      "national_park_count": 2,
+      "wildlife_sanctuary_count": 6,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 7,
+      "total_known_area_sqkm": 747.11
+    },
+    {
+      "state_code": "MP",
+      "slug": "madhya-pradesh",
+      "name": "Madhya Pradesh",
+      "area_count": 35,
+      "national_park_count": 10,
+      "wildlife_sanctuary_count": 25,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 35,
+      "total_known_area_sqkm": 11452.21
+    },
+    {
+      "state_code": "MZ",
+      "slug": "mizoram",
+      "name": "Mizoram",
+      "area_count": 11,
+      "national_park_count": 2,
+      "wildlife_sanctuary_count": 9,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 11,
+      "total_known_area_sqkm": 1509.75
+    },
+    {
+      "state_code": "NL",
+      "slug": "nagaland",
+      "name": "Nagaland",
+      "area_count": 6,
+      "national_park_count": 2,
+      "wildlife_sanctuary_count": 4,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 5,
+      "total_known_area_sqkm": 245.93
+    },
+    {
+      "state_code": "OD",
+      "slug": "odisha",
+      "name": "Odisha",
+      "area_count": 20,
+      "national_park_count": 1,
+      "wildlife_sanctuary_count": 19,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 20,
+      "total_known_area_sqkm": 7239.65
+    },
+    {
+      "state_code": "PB",
+      "slug": "punjab",
+      "name": "Punjab",
+      "area_count": 13,
+      "national_park_count": 0,
+      "wildlife_sanctuary_count": 13,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 13,
+      "total_known_area_sqkm": 326.6
+    },
+    {
+      "state_code": "PY",
+      "slug": "puducherry",
+      "name": "Puducherry",
+      "area_count": 1,
+      "national_park_count": 0,
+      "wildlife_sanctuary_count": 1,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 1,
+      "total_known_area_sqkm": 3.9
+    },
+    {
+      "state_code": "RJ",
+      "slug": "rajasthan",
+      "name": "Rajasthan",
+      "area_count": 29,
+      "national_park_count": 4,
+      "wildlife_sanctuary_count": 25,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 29,
+      "total_known_area_sqkm": 9265.65
+    },
+    {
+      "state_code": "SK",
+      "slug": "sikkim",
+      "name": "Sikkim",
+      "area_count": 8,
+      "national_park_count": 1,
+      "wildlife_sanctuary_count": 7,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 8,
+      "total_known_area_sqkm": 2183.1
+    },
+    {
+      "state_code": "TN",
+      "slug": "tamil-nadu",
+      "name": "Tamil Nadu",
+      "area_count": 30,
+      "national_park_count": 3,
+      "wildlife_sanctuary_count": 25,
+      "dual_designation_count": 2,
+      "areas_with_known_area": 30,
+      "total_known_area_sqkm": 3271.86
+    },
+    {
+      "state_code": "TR",
+      "slug": "tripura",
+      "name": "Tripura",
+      "area_count": 6,
+      "national_park_count": 2,
+      "wildlife_sanctuary_count": 4,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 6,
+      "total_known_area_sqkm": 640.35
+    },
+    {
+      "state_code": "TS",
+      "slug": "telangana",
+      "name": "Telangana",
+      "area_count": 12,
+      "national_park_count": 3,
+      "wildlife_sanctuary_count": 9,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 12,
+      "total_known_area_sqkm": 5692.32
+    },
+    {
+      "state_code": "UK",
+      "slug": "uttarakhand",
+      "name": "Uttarakhand",
+      "area_count": 14,
+      "national_park_count": 6,
+      "wildlife_sanctuary_count": 8,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 13,
+      "total_known_area_sqkm": 8197.12
+    },
+    {
+      "state_code": "UP",
+      "slug": "uttar-pradesh",
+      "name": "Uttar Pradesh",
+      "area_count": 23,
+      "national_park_count": 0,
+      "wildlife_sanctuary_count": 23,
+      "dual_designation_count": 0,
+      "areas_with_known_area": 23,
+      "total_known_area_sqkm": 4599.31
+    },
+    {
+      "state_code": "WB",
+      "slug": "west-bengal",
+      "name": "West Bengal",
+      "area_count": 21,
+      "national_park_count": 5,
+      "wildlife_sanctuary_count": 15,
+      "dual_designation_count": 1,
+      "areas_with_known_area": 21,
+      "total_known_area_sqkm": 3169.94
+    }
+  ],
+  "types": [
+    {
+      "id": "national_park",
+      "label": "National Park",
+      "description": "Areas notified under Section 35 of the Wild Life (Protection) Act, 1972.",
+      "count": 95
+    },
+    {
+      "id": "wildlife_sanctuary",
+      "label": "Wildlife Sanctuary",
+      "description": "Areas notified under Section 18/26A of the Wild Life (Protection) Act, 1972.",
+      "count": 554
+    },
+    {
+      "id": "national_park_and_sanctuary",
+      "label": "National Park & Sanctuary",
+      "description": "Areas carrying dual National Park and Wildlife Sanctuary designation in the PM GatiShakti layer.",
+      "count": 4
+    }
+  ],
+  "zones": [
+    {
+      "id": "trans-himalaya",
+      "label": "Trans-Himalaya",
+      "wii_zone_number": 1,
+      "count": 6
+    },
+    {
+      "id": "himalaya",
+      "label": "Himalaya",
+      "wii_zone_number": 2,
+      "count": 80
+    },
+    {
+      "id": "desert",
+      "label": "Desert",
+      "wii_zone_number": 3,
+      "count": 8
+    },
+    {
+      "id": "semi-arid",
+      "label": "Semi-Arid",
+      "wii_zone_number": 4,
+      "count": 63
+    },
+    {
+      "id": "western-ghats",
+      "label": "Western Ghats",
+      "wii_zone_number": 5,
+      "count": 81
+    },
+    {
+      "id": "deccan-peninsula",
+      "label": "Deccan Peninsula",
+      "wii_zone_number": 6,
+      "count": 112
+    },
+    {
+      "id": "gangetic-plain",
+      "label": "Gangetic Plain",
+      "wii_zone_number": 7,
+      "count": 92
+    },
+    {
+      "id": "coasts",
+      "label": "Coasts",
+      "wii_zone_number": 8,
+      "count": 36
+    },
+    {
+      "id": "north-east",
+      "label": "North-East",
+      "wii_zone_number": 9,
+      "count": 57
+    },
+    {
+      "id": "islands",
+      "label": "Islands",
+      "wii_zone_number": 10,
+      "count": 96
+    },
+    {
+      "id": "unspecified",
+      "label": "Unspecified in Source",
+      "wii_zone_number": null,
+      "count": 22
+    }
+  ],
+  "sources": [
+    {
+      "id": "bharatlas-gs-wildlife",
+      "title": "Wildlife Sanctuaries + National Parks (PM GatiShakti / MoEFCC Snapshot 2024)",
+      "provider": "Bharatlas / DataMeet (PM GatiShakti india_sanctuary_nationalpark_final)",
+      "api_url": "https://bharatlas.com/api/v1/layers/gs_wildlife/query?limit=2000",
+      "view_url": "https://bharatlas.com/view/gs_wildlife",
+      "mirror_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/forests",
+      "copyright_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "wii_copyright_url": "https://wii.gov.in/copyright-policy",
+      "license": "CC0-1.0 Public Domain",
+      "raw_feature_count": 665,
+      "deduplicated_area_count": 653,
+      "bytes": 967827,
+      "sha256": "27853377b396206f45600d2abe6f8c7efd1cabf61c117d9a7b896662a48993c6",
+      "fetched_at": "2026-12-01T10:31:51.893Z"
+    }
+  ],
+  "featured_areas": [
+    {
+      "id": "pa-344",
+      "wii_code": "AS02",
+      "name": "Kaziranga National Park Core",
+      "official_name": "Kaziranga NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "AS",
+      "state_name": "Assam",
+      "state_slug": "assam",
+      "district": "Golaghat, Sonitpur",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "18",
+      "census_2011_district_code": "306",
+      "area_sqkm": 858.98,
+      "area_ha": 1023.38,
+      "established_year": 1974,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "north-east",
+      "biogeographic_zone_label": "North-East",
+      "biogeographic_zone_raw": "North-east",
+      "habitat": "Moist mixed semi-evergreen forest, moist mixed deciduous forest",
+      "fauna_highlights": "One-horned Rhinoceros, Tiger, Wild Buffalo, Eastern Swamp Deer, Leopard, Fishing Cat, Large Indian Civet, Small Indian Civet, Sambar, Barking Deer, Hog Deer, Gaur, Hog Badger, Hoolock Gibbon, Capped Langur, Assamese Macaque, Rhesus Macaque, Sloth Bear, G",
+      "flora_highlights": "Kumbhi, Indian Gooseberry, Elephant Apple",
+      "best_time_to_visit": "November-April",
+      "access": {
+        "by_air": "The distances to Kohora are: Jorhat, 89 km; Nagaon, 96 km; Guwahati, 219 km; Golaghat, 73 km; Bokakhat, 21 km.",
+        "by_rail": "The railhead is Guwahati.",
+        "by_road": "Rowraiah (Jorhat) is the nearest airport (97 km). LGBI Airport (Guwahati) is 239 km away",
+        "by_sea": null
+      },
+      "stay": "Government-run and private lodges",
+      "office_address": "The Director, Kaziranga National Park, P.O. Bokakhat, Golaghat District",
+      "contact": "Phone: 03776-268095 Email: unicornis@sancharnet.in",
+      "centroid": {
+        "lat": 26.678637,
+        "lng": 93.266756
+      },
+      "zones": [],
+      "source_gids": [
+        "344"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "kaziranga-national-park-core"
+    },
+    {
+      "id": "pa-596",
+      "wii_code": "MP05",
+      "name": "Kanha National Park",
+      "official_name": "Kanha NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "MP",
+      "state_name": "Madhya Pradesh",
+      "state_slug": "madhya-pradesh",
+      "district": "Mandla, Balaghat",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "23",
+      "census_2011_district_code": "465",
+      "area_sqkm": 940,
+      "area_ha": null,
+      "established_year": 1955,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "gangetic-plain",
+      "biogeographic_zone_label": "Gangetic Plain",
+      "biogeographic_zone_raw": "Gangetic plain",
+      "habitat": "Mixed deciduous forest",
+      "fauna_highlights": "Gaur, Hyaena, Leopard, Sloth Bear, Tiger, Wild Boar, Wild Dog, Indian Wolf, Flying Squirrel, Ratel, Indian Porcupine, Bluebull, Indian Pangolin; Woolly Necked Stork, Changeable Hawk Eagle, Verditer Flycatcher, Barred Button Quail, Black Rumped Flameback,",
+      "flora_highlights": "Sal, Bamboo, Dhaora, Tendu, Arjun, Amla, Palas, Salai, Mango, Jamun, Babul, Banyan, Ber, Dhok, Jamun, Kadam, Khajur, Khair",
+      "best_time_to_visit": "October-June",
+      "access": {
+        "by_air": "Nearest airports are Nagpur, Jabalpur, Raipur",
+        "by_rail": "Nearest Railway Stations are Jabalpur, Gondia, Raipur, Bilaspur, Balaghat",
+        "by_road": "Well connected by road to Jabalpur, Nagpur, Balaghat, Mandla",
+        "by_sea": null
+      },
+      "stay": "Khatia Jungle Camp at Khatia, Kisli Forest Rest House, Mukki Forest Rest House (For booking: Phone (+91 7642 250760), fax (+91 7642 251266) and email fdknp.mdl@mp.gov.in; fdkanha@rediffmail.com) Several options of hotels and resorts available.",
+      "office_address": "Field Director, Kanha Tiger Reserve, Mandla, MP,",
+      "contact": "Ph: 07642-250760 Email: dirkanhanp@ mpforest.org, fdkanha@rediffmail.com",
+      "centroid": {
+        "lat": 22.248205,
+        "lng": 80.774954
+      },
+      "zones": [
+        "Core Zone",
+        "Buffer Zone"
+      ],
+      "source_gids": [
+        "596",
+        "597"
+      ],
+      "source_feature_count": 2,
+      "upstream_source": "State Forest Department Data",
+      "slug": "kanha-national-park"
+    },
+    {
+      "id": "pa-64",
+      "wii_code": "GJ03",
+      "name": "Gir National Park",
+      "official_name": "Gir National Park",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "GJ",
+      "state_name": "Gujarat",
+      "state_slug": "gujarat",
+      "district": "Gir Somnath",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "24",
+      "census_2011_district_code": "729",
+      "area_sqkm": 258.71,
+      "area_ha": null,
+      "established_year": 1975,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "semi-arid",
+      "biogeographic_zone_label": "Semi-Arid",
+      "biogeographic_zone_raw": "Semi-arid: Gujarat Rajputana",
+      "habitat": "Dry teak forest",
+      "fauna_highlights": "Asiatic Lion, Leopard, Striped Hyaena, Spotted Deer, Bluebull, Sambar, Wild Boar, Black-naped Hare; more than 300 species of bird, including Red-headed Vulture, Mottled Wood Owl, Black-hooded Oriole, Crested Tree Swift; Marsh Crocodile, Star Tortoise, Mo",
+      "flora_highlights": "More than 500 plant species in all have been identified in Gir, including 132 tree species, of which Teak is dominant",
+      "best_time_to_visit": "November to March",
+      "access": {
+        "by_air": "The closest airport is at Diu, 95 km away. There are airports at Bhavnagar, Junagadh and Rajkot also",
+        "by_rail": "The park is 45 km from Veraval, the closest railway station. The major cities of Gujarat are well connected by rail to each other and to the metropolitan cities of India.",
+        "by_road": "The nearest city is Junagadh, which is well connected to the major cities of Gujarat.",
+        "by_sea": null
+      },
+      "stay": "Lot of Hotels, Resorts, Farmhouses, Jungle lodge are easily available in Sasan Gir for all kinds of accomodation requirements",
+      "office_address": "Deputy Conservator of Forests, Wildlife Division Sasan Gir Junagadh",
+      "contact": "Telephone: 02877-285621",
+      "centroid": {
+        "lat": 21.089596,
+        "lng": 70.768297
+      },
+      "zones": [],
+      "source_gids": [
+        "64"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "gir-national-park"
+    },
+    {
+      "id": "pa-574",
+      "wii_code": "UK01",
+      "name": "Corbett National Park",
+      "official_name": "Corbett NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "UK",
+      "state_name": "Uttarakhand",
+      "state_slug": "uttarakhand",
+      "district": "Garhwal & Nainital",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "05",
+      "census_2011_district_code": "065",
+      "area_sqkm": 520.82,
+      "area_ha": null,
+      "established_year": 1936,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "himalaya",
+      "biogeographic_zone_label": "Himalaya",
+      "biogeographic_zone_raw": "Shivalik, Himalayan zone",
+      "habitat": "Dense deciduous forest; Upper Gangetic Plains moist deciduous forests; Himalayan sub-tropical pine forest",
+      "fauna_highlights": "Tiger, Asian Elephant, Leopard, Jungle Cat, Fishing Cat, Leopard Cat, Barking Deer, Sambar, Hog Deer, Spotted Deer, Sloth Bear, Himalayan Black Bear, Grey Mongoose, Yellow-throated Marten, Himalayan Goral, Indian Pangolin, Grey Langur, Rhesus Macaque; Cr",
+      "flora_highlights": "Sal, Haldu, Rohini, Terminalia Sp., Mallotus philippensis, Jamun, Diospyros Tomentosa, Tectona grandis, Silver Oak, Eucalyptus, Jacaranda and Bottlebrush, Casia Fistula, Kachnar, Semal, Dhak , Madaar or Indian Coral",
+      "best_time_to_visit": "July-September",
+      "access": {
+        "by_air": "Nearest airport is Pantnagar where the park is about 1 hr drive",
+        "by_rail": "Nearest railway station is Ramnagar",
+        "by_road": "Nearest town is Ramnagar, which is well connected with road network.",
+        "by_sea": null
+      },
+      "stay": "Forest rest house, options for private accommodation nearby. https://www.jim-corbett-gov.in/.",
+      "office_address": "Director, Corbett Tiger Reserve Ramnagar (Nainital) 244715",
+      "contact": "Phone: +91-5947-253977",
+      "centroid": {
+        "lat": 29.57354,
+        "lng": 78.853437
+      },
+      "zones": [],
+      "source_gids": [
+        "574"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "corbett-national-park"
+    },
+    {
+      "id": "pa-595",
+      "wii_code": "MP01",
+      "name": "Bandhavgarh National Park",
+      "official_name": "Bandhavgarh NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "MP",
+      "state_name": "Madhya Pradesh",
+      "state_slug": "madhya-pradesh",
+      "district": "Umaria",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "23",
+      "census_2011_district_code": "465",
+      "area_sqkm": 448.85,
+      "area_ha": null,
+      "established_year": 1968,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "gangetic-plain",
+      "biogeographic_zone_label": "Gangetic Plain",
+      "biogeographic_zone_raw": "Gangetic Plain",
+      "habitat": "Mixed deciduous forest",
+      "fauna_highlights": "Tiger, Leopard, Sambar, Barking Deer, Bluebull, Wild Boar, Gaur; Woolly Necked Stork, Changeable Hawk Eagle, Verditer Flycatcher, Barred Button Quail, Black Rumped Flameback; krait, rat snake, python, turtle",
+      "flora_highlights": "Sal, Bamboo, Dhaora, Tendu, Arjun, Amla, Palas, Salai, Mango, Jamun, Babul, Banyan, Ber, Dhok, Jamun, Kadam, Khajur, Khair",
+      "best_time_to_visit": "February-June",
+      "access": {
+        "by_air": "Nearest Airports are Jabalpur, Khajurao and Nagpur",
+        "by_rail": "Nearest railway stations are Umariya, Katni and Jabalpur",
+        "by_road": "Park is well connected by road",
+        "by_sea": null
+      },
+      "stay": "White tiger lodge, Tala Forest rest house, Tala Book Safari Online: https:// forest.mponline.gov.in/ Index.aspx.",
+      "office_address": "Field Director, Bandhavgarh Tiger Reserve, Umaria, Madhya Pradesh, 484661",
+      "contact": "Ph: 07653-222214 Email : dirbandhavgarhNP@mpforest.org ; fdbnp. umr@mp.gov.in",
+      "centroid": {
+        "lat": 23.752386,
+        "lng": 80.990506
+      },
+      "zones": [
+        "Buffer Zone",
+        "Core Zone"
+      ],
+      "source_gids": [
+        "595",
+        "647"
+      ],
+      "source_feature_count": 2,
+      "upstream_source": "State Forest Department Data",
+      "slug": "bandhavgarh-national-park"
+    },
+    {
+      "id": "pa-498",
+      "wii_code": "RJ04",
+      "name": "Ranthambore National Park",
+      "official_name": "Ranthambhore NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "RJ",
+      "state_name": "Rajasthan",
+      "state_slug": "rajasthan",
+      "district": "Sawaimadhopur",
+      "circle": null,
+      "division": "Sawaimadhopur RTR-I Wildlife",
+      "census_2011_state_code": "08",
+      "census_2011_district_code": "115",
+      "area_sqkm": 282,
+      "area_ha": 282.03,
+      "established_year": 1980,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "semi-arid",
+      "biogeographic_zone_label": "Semi-Arid",
+      "biogeographic_zone_raw": "Semi-arid Zone",
+      "habitat": "Tropical dry deciduous forest",
+      "fauna_highlights": "Tiger, Leopard, Striped Hyaena, Sambar, Spotted Deer, Bluebull, Hanuman Langur, Golden Jackal, Jungle Cat, Caracal, Sloth Bear, Blackbuck, Black-naped Hare, Wild Boar, Chinkara, Common Palm Civet, Common Yellow Bat, Desert Cat, Five-striped Palm Squirrel",
+      "flora_highlights": "Babul, Am, Imli, Banyan, Ber, Dhak, Dhok, Jamun, Kadam, Khajur, Khair, Karel, Khejda, Kakera, Mohua, Neem",
+      "best_time_to_visit": "October-May",
+      "access": {
+        "by_air": "Sawai Madhopur (15 km)",
+        "by_rail": "Sawai Madhopur (11 km)",
+        "by_road": "Sawai Madhopur",
+        "by_sea": null
+      },
+      "stay": "Forest guest house and local hotel available in Sawai Madhopur.",
+      "office_address": "Principal Chief Conservators of Forests & Chief Wildlife Warden, Rajasthan",
+      "contact": "Phone: 9413355936, 0141-2700151 Email: pccf.cwlw.forest@rajasthan.gov.in",
+      "centroid": {
+        "lat": 26.027966,
+        "lng": 76.509259
+      },
+      "zones": [],
+      "source_gids": [
+        "498"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "ranthambore-national-park"
+    },
+    {
+      "id": "pa-541",
+      "wii_code": "TN04",
+      "name": "Mudumalai Tiger Resrve",
+      "official_name": "Mudumalai NP",
+      "designation": "national_park_and_sanctuary",
+      "designation_label": "National Park & Sanctuary",
+      "raw_categories": [
+        "National Park/Sanctuary"
+      ],
+      "state_code": "TN",
+      "state_name": "Tamil Nadu",
+      "state_slug": "tamil-nadu",
+      "district": "The Nilgiris",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "33",
+      "census_2011_district_code": "629",
+      "area_sqkm": 103.23,
+      "area_ha": null,
+      "established_year": 1990,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "western-ghats",
+      "biogeographic_zone_label": "Western Ghats",
+      "biogeographic_zone_raw": "Western Ghats",
+      "habitat": "Primarily moist deciduous forest. Tends to become dry deciduous forest towards Bandipur. Mainly mixed forests with bamboo",
+      "fauna_highlights": "Asian Elephant, Gaur, Sambar, Spotted Deer, Wild Dog, Leopard, Tiger, Sloth Bear, Barking Deer, Four-horned Antelope, Grey Langur; Malabar Grey Hornbill, Malabar Pied Hornbill, Malabar Laughing Thrush; Indian Rock Python, Mugger, Common Indian Monitor Li",
+      "flora_highlights": "Casseria ovoides, Litsea mysorensis, Cinnamomum malabatrum, Olea dioca, Terminalia arjuna, Mangifera indica, Bambusa Spp., Dendrocalamus strictus",
+      "best_time_to_visit": "Throughout the year",
+      "access": {
+        "by_air": "Ooty",
+        "by_rail": "Ooty",
+        "by_road": "Coimbatore (170 km)",
+        "by_sea": null
+      },
+      "stay": "Lodges, rest houses and dormitories at Theppakadu and Masinagudi.",
+      "office_address": "Chief Conservator of Forests and Field Director Mudumalai Tiger Reserve, Mount Stuart Hills, Udhagamandalam",
+      "contact": "Phone:0423-2444098 Email: fdmtr.tnnlg@nic.in",
+      "centroid": {
+        "lat": 11.619176,
+        "lng": 76.553804
+      },
+      "zones": [],
+      "source_gids": [
+        "541"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "mudumalai-tiger-resrve"
+    },
+    {
+      "id": "pa-62",
+      "wii_code": "KL06",
+      "name": "Silent Valley National Park",
+      "official_name": "Silent Valley NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "state_slug": "kerala",
+      "district": "Palakkad",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "32",
+      "census_2011_district_code": "594",
+      "area_sqkm": 89.52,
+      "area_ha": null,
+      "established_year": 1984,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "western-ghats",
+      "biogeographic_zone_label": "Western Ghats",
+      "biogeographic_zone_raw": "Western Ghats",
+      "habitat": "West Coast tropical evergreen forest, Southern subtropical broad-leaved hill forest, Southern montane wet temperate forest",
+      "fauna_highlights": "Lion-tailed Macaque, Nilgiri Langur, Malabar Giant Squirrel, Nilgiri Tahr, Hairy-winged Bat; Nilgiri Wood Pigeon, Rufous Babbler, Crimson-backed Sunbird, Nilgiri Blue Robin, Greyheaded Bulbul",
+      "flora_highlights": "Ellettaria cardamomum, Impatiens sivarajanii, Cullenia exarillata, Palaquium ellipticum, Mesua ferrea",
+      "best_time_to_visit": "December-April",
+      "access": {
+        "by_air": "If you are travelling to the sanctuary by air, you could arrive at one of the airports in Kerala, like Kozhikode, and Coimbatore.",
+        "by_rail": "The railhead is Palakkad",
+        "by_road": "The nearest town is Palakkad. You could approach the park through this town or from Tamil Nadu.",
+        "by_sea": null
+      },
+      "stay": "Plenty of Hotels, Resorts, Eco-huts, Lodges and Guest houses are available in nearby areas.",
+      "office_address": "Wildlife Warden, Silent Valley Division, Mannarkkad P.O., Palakkad 678582",
+      "contact": "Phone: 04924-222056, Email: ww-svnp@forest.kerala.gov.in",
+      "centroid": {
+        "lat": 11.136264,
+        "lng": 76.442697
+      },
+      "zones": [],
+      "source_gids": [
+        "62"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "silent-valley-national-park"
+    },
+    {
+      "id": "pa-455",
+      "wii_code": "LA01",
+      "name": "Hemis National Park",
+      "official_name": "Hemis National Park",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "LA",
+      "state_name": "Ladakh",
+      "state_slug": "ladakh",
+      "district": "Leh(Ladakh)",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "37",
+      "census_2011_district_code": "003",
+      "area_sqkm": 3350,
+      "area_ha": null,
+      "established_year": 1981,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "trans-himalaya",
+      "biogeographic_zone_label": "Trans-Himalaya",
+      "biogeographic_zone_raw": "Trans-Himalayan Zone",
+      "habitat": "The upper mountain slopes are moist and are characterized by alpine vegetation while the other parts of the park support steppe vegetation",
+      "fauna_highlights": "Snow Leopard, Ibex, Tibetan Argali, Blue Sheep, Ladakhi Urial, Tibetan Wolf, Red Fox, Himalayan Marmot, Mountain Weasel, Woolly Hare; Golden Eagle, Lammergeier Vulture, Himalayan Griffon Vulture, Brown Accentor, Robin Accentor, Tickell’s Leaf Warbler,",
+      "flora_highlights": "Anemone Spp., Gentiana Spp., Lloydia Spp., Delphinium caragana, Artemisia Spp., Stachys Spp., and Ephedra Spp.",
+      "best_time_to_visit": "Mid-June to Mid-October for trekking, and December-February to spot snow leopards.",
+      "access": {
+        "by_air": "The park is located about 5 kms from Leh. The Leh Airport is the closest airport to the park.",
+        "by_rail": "The nearest Railway Stations are Jammu Tawi and Kalka. One can hire a cab for leh/ Hemis NP. The distance from Jammu to Leh is about 800km, takes 15-16 hours and passes through picturesque route via Leh-Manali highway.",
+        "by_road": "Nearest town Leh is well connected to Major Cities and Places by road network.",
+        "by_sea": null
+      },
+      "stay": null,
+      "office_address": "Wildlife Warden, Near Council Office, Leh",
+      "contact": "Phone: 01982-252171, 9419168155 Email: wildlifewardenleh@gmail.com",
+      "centroid": {
+        "lat": 33.718586,
+        "lng": 77.372475
+      },
+      "zones": [],
+      "source_gids": [
+        "455"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "hemis-national-park"
+    },
+    {
+      "id": "pa-662",
+      "wii_code": null,
+      "name": "Shravathy Valley LTM Wildlife Sanctuary",
+      "official_name": "Shravathy Valley LTM Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "state_slug": "karnataka",
+      "district": "Uttara Kannada",
+      "circle": null,
+      "division": "Shravathy Valley Ltm Wildlife Sanctuary",
+      "census_2011_state_code": "29",
+      "census_2011_district_code": "569",
+      "area_sqkm": null,
+      "area_ha": null,
+      "established_year": null,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "unspecified",
+      "biogeographic_zone_label": "Unspecified in Source",
+      "biogeographic_zone_raw": null,
+      "habitat": null,
+      "fauna_highlights": null,
+      "flora_highlights": null,
+      "best_time_to_visit": null,
+      "access": {
+        "by_air": null,
+        "by_rail": null,
+        "by_road": null,
+        "by_sea": null
+      },
+      "stay": null,
+      "office_address": null,
+      "contact": null,
+      "centroid": {
+        "lat": 14.425606,
+        "lng": 74.66647
+      },
+      "zones": [],
+      "source_gids": [
+        "662"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "shravathy-valley-ltm-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-651",
+      "wii_code": "LD01",
+      "name": "Dr. Salim Ali Bird Sanctuary - (Pitti Bird Sanctuary)",
+      "official_name": "Dr. Salim Ali Bird Sanctuary - (Pitti Bird Sanctuary)",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "LD",
+      "state_name": "Lakshadweep",
+      "state_slug": "lakshadweep",
+      "district": "Lakshadweep Island",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "31",
+      "census_2011_district_code": "587",
+      "area_sqkm": 0.01,
+      "area_ha": null,
+      "established_year": 1995,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": 1995,
+      "biogeographic_zone": "islands",
+      "biogeographic_zone_label": "Islands",
+      "biogeographic_zone_raw": "Islands",
+      "habitat": "Barren sand bank",
+      "fauna_highlights": "Parrot Fish (Callyedon sordidus), Butterfly Fish (Chaetodon auriga), Surgeon Fish (Acanthurus lineotus); Sooty Tern, Greater Crested Tern, Lesser Crested Tern, Brown Noddy",
+      "flora_highlights": "Banana, Vazha (Musa paradisiaca), Colocassia, Chambu (Colocassia antiquarum) Drumstick (Moringa oleifera), Bread Fruit, Chakka (Artocarpus incisa)",
+      "best_time_to_visit": "October to March",
+      "access": {
+        "by_air": "Agatti island can be reached by flight from Kochi. From Agatti, boats are available to Kavaratti-Pitti Lakshwadeep is connected to Cochin by sea route.",
+        "by_rail": null,
+        "by_road": null,
+        "by_sea": "Seven passenger ships-MV Kavaratti, MV Arabian Sea, MV Lakshadweep Sea, MV Lagoon, MV Corals, MV Amindivi and MV Minicoy, operate between Cochin and Lakshadweep."
+      },
+      "stay": "Dak Bungalow, Kavaratti & Agatti",
+      "office_address": "Forest and Environment Department Lakshadweep",
+      "contact": "Phone: 04896-263365, Email: lak-dcf@nic.in",
+      "centroid": {
+        "lat": 10.77525,
+        "lng": 72.534211
+      },
+      "zones": [],
+      "source_gids": [
+        "651"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "MOEF Map",
+      "slug": "dr-salim-ali-bird-sanctuary-pitti-bird-sanctuary"
+    },
+    {
+      "id": "pa-132",
+      "wii_code": "GJ14",
+      "name": "Kachchh Desert Sanctuary",
+      "official_name": "Kachchh Desert Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "GJ",
+      "state_name": "Gujarat",
+      "state_slug": "gujarat",
+      "district": "Kachchh",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "24",
+      "census_2011_district_code": "468",
+      "area_sqkm": 7506.22,
+      "area_ha": null,
+      "established_year": 1986,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "desert",
+      "biogeographic_zone_label": "Desert",
+      "biogeographic_zone_raw": "Desert",
+      "habitat": "Saline desert, mudflats",
+      "fauna_highlights": "Indian Gazelle, Foxes, Striped Hyaena, Bluebull; Greater Flamingo, Lesser Flamingo, Rosy Pelican, Avocet, Houbara Bustard; Spiny-tailed Lizard",
+      "flora_highlights": "Prosopis chilensis, Gugal Spp., Thor, Gorad, Kerdo",
+      "best_time_to_visit": "November to March",
+      "access": {
+        "by_air": "The nearest airport is at Bhuj. The distance is about 110 km to the sanctuary.",
+        "by_rail": "Bhuj railway station is the nearest station.",
+        "by_road": "You can travel by bus up to Rapar, the nearest bus station (20 km). Beyond here, you need to use personal transport.",
+        "by_sea": null
+      },
+      "stay": "There are rest houses (PWD, Tourism Department, Panchayat) at Rapar. There are hotels and a Jain dharamshala also at Rapar.",
+      "office_address": "Kachchh Desert Wildlife Sanctuary, Bhuj Kachchh",
+      "contact": "Telephone: 02832-250227",
+      "centroid": {
+        "lat": 23.927052,
+        "lng": 70.545555
+      },
+      "zones": [],
+      "source_gids": [
+        "132"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "kachchh-desert-sanctuary"
+    },
+    {
+      "id": "pa-456",
+      "wii_code": "LA03",
+      "name": "Karakoram Wildlife Sanctuary",
+      "official_name": "Karakoram (Nubra Shyok) Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "LA",
+      "state_name": "Ladakh",
+      "state_slug": "ladakh",
+      "district": "Leh(Ladakh)",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "37",
+      "census_2011_district_code": "003",
+      "area_sqkm": 5000,
+      "area_ha": null,
+      "established_year": 1987,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "himalaya",
+      "biogeographic_zone_label": "Himalaya",
+      "biogeographic_zone_raw": "Himalayan Zone",
+      "habitat": "Being a cold desert area, the vegetation in Karakoram Wildlife Sanctuary is quite sparse.",
+      "fauna_highlights": "Tibetan Antelope, Tibetan gazalle, Himalayan ibex, Bharal, Snow leopard, lynx, wolf, red fox, Himalayan marmot, common otter, Woolly hare, Double humped camel; Gadwall, Tufted Duck, Merganser, Booted Eagle, Golden Eagle, Lammergeier, Himalayan Griffon Vu",
+      "flora_highlights": "The riverine vegetation of this sanctuary is bifurcated as Natural Riverine Vegetation and Artificial Vegetation. The Natural Riverine Vegetation includes broad-leaved shrubs, viz, Ephedra, Caragana and numerous bushes. This type of vegetation is virtual",
+      "best_time_to_visit": "May-August",
+      "access": {
+        "by_air": "Nearest airport is Leh.",
+        "by_rail": "The nearest Railway Stations are Jammu Tawi and Kalka. One can hire a cab for Leh/ Hemis NP. The distance from Jammu to leh is about 800km, takes 15-16 hours and passes through picturesque route via Leh-Manali highway.",
+        "by_road": "Nearest town Leh is well connected to major cities and places by road network. From Leh, its about 4-5 hours drive",
+        "by_sea": null
+      },
+      "stay": null,
+      "office_address": "Wildlife Warden, Near Council Office, Leh",
+      "contact": "Phone: 01982-252171, 9419168155 Email: wildlifewardenleh@gmail.com",
+      "centroid": {
+        "lat": 34.906025,
+        "lng": 77.625605
+      },
+      "zones": [],
+      "source_gids": [
+        "456"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "karakoram-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-147",
+      "wii_code": "GJ27",
+      "name": "Wild Ass Sanctuary",
+      "official_name": "Wild Ass Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "GJ",
+      "state_name": "Gujarat",
+      "state_slug": "gujarat",
+      "district": "Surendranagar",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "24",
+      "census_2011_district_code": "475",
+      "area_sqkm": 4953.71,
+      "area_ha": null,
+      "established_year": 1973,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "desert",
+      "biogeographic_zone_label": "Desert",
+      "biogeographic_zone_raw": "Desert",
+      "habitat": "Desert, seasonal shallow fresh water",
+      "fauna_highlights": "Wild Ass, Bluebull, Wolf, Jackal, Indian Fox; Houbara Bustard, Spoonbill, Greater Flamingo, Lesser Flamingo, Great Crested Grebe, Common Crane",
+      "flora_highlights": "Prosopis chilensis, Morad, Dolari, Khijdo, Akado",
+      "best_time_to_visit": "November to March",
+      "access": {
+        "by_air": "You could fly to Ahmedabad (105 km) or Rajkot (140 km) to visit this sanctuary.",
+        "by_rail": "The closest railway station is at Dhrangadhra, 22 km away. Ahmedabad and Rajkot (104 km) are major railway stations close to this sanctuary that you could travel to.",
+        "by_road": "Take a bus to Dhrangadhra (the bus station is 16 km from the sanctuary) or to Halvad (22 km).",
+        "by_sea": null
+      },
+      "stay": "Rest houses at Dhrangadhra, Bajana, Patdi and Jainabad Hotels at Surendranagar.",
+      "office_address": "Sanctuary Superintendent, Dhrangadhra, Surendranagar 363310",
+      "contact": "Telephone: 02754-260716",
+      "centroid": {
+        "lat": 23.79489,
+        "lng": 71.019074
+      },
+      "zones": [],
+      "source_gids": [
+        "147"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "wild-ass-sanctuary"
+    },
+    {
+      "id": "pa-332",
+      "wii_code": "AR04",
+      "name": "Dibang Wildlife Sanctuary",
+      "official_name": "Dibang",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "AR",
+      "state_name": "Arunachal Pradesh",
+      "state_slug": "arunachal-pradesh",
+      "district": "Dibang Valley",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "12",
+      "census_2011_district_code": "253",
+      "area_sqkm": 4149,
+      "area_ha": 463308.68,
+      "established_year": 1991,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "himalaya",
+      "biogeographic_zone_label": "Himalaya",
+      "biogeographic_zone_raw": "Himalaya",
+      "habitat": "Tropical wet evergreen forest, tropical grassland",
+      "fauna_highlights": "Mishmi Takin, Red Goral, Musk Deer, Red Panda, Asiatic Black Bear, Tiger; White-rumped Vulture, Slender-billed Vulture, Bengal Florican, White-winged Duck, Lesser Adjutant, Swamp Francolin, Marsh Babbler, Jerdon’s Babbler, Black-breasted Parrotbill; In",
+      "flora_highlights": "Suga Spp., Abies Spp., Pinus wallichinana, Taxus baccata, Sedum Spp., Saxifraga Spp., Saussaurea Spp., Arenaria Spp., Pheum Spp.",
+      "best_time_to_visit": "October-May",
+      "access": {
+        "by_air": "Dibrugarh is the nearest airport.",
+        "by_rail": "Roing has a railway station.",
+        "by_road": "Roing is the nearest town",
+        "by_sea": null
+      },
+      "stay": "Forest rest houses Other Government and Private accommodation around the Sanctuary and in Anini.",
+      "office_address": "Divisional Forest Officer O/o DFO, Mehao Wildlife Sanctuary Division, Roing Phone: 03803-222408 (O), 03803-222435 (R)",
+      "contact": "Divisional Forest Officer O/o DFO, Mehao Wildlife Sanctuary Division, Roing Phone: 03803-222408 (O), 03803-222435 (R)",
+      "centroid": {
+        "lat": 29.057788,
+        "lng": 95.927681
+      },
+      "zones": [],
+      "source_gids": [
+        "332"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "dibang-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-622",
+      "wii_code": "LA02",
+      "name": "Changthang Cold Desert Wildlife Sanctuary",
+      "official_name": "Changthang Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "LA",
+      "state_name": "Ladakh",
+      "state_slug": "ladakh",
+      "district": "Leh(Ladakh)",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "37",
+      "census_2011_district_code": "003",
+      "area_sqkm": 4000,
+      "area_ha": null,
+      "established_year": 1987,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "trans-himalaya",
+      "biogeographic_zone_label": "Trans-Himalaya",
+      "biogeographic_zone_raw": "Trans-Himalayan Zone",
+      "habitat": "The topography is formed of deep gorges, extensive plateau, lake and river basins, and rolling hills.",
+      "fauna_highlights": "Snow Leopard, Tibetan wild ass, Lynx, Pallas’s Cat, Tibetan wolf, Tibetan argali, Wild Yak, Tibetan gazelle, the Tibetan antelopes, Ladakh Urial, Blue Sheep, Wild Yak, Tibetan sand fox; Black-necked Crane, Bar-headed goose, Great crested Grebe, Golden",
+      "flora_highlights": "Caragana versicolor, Geranium pratense, Artemisia Spp., Hippophae rhamnoides, Rhodiola imbricate, Polygonum aviculare, Caragana pygmea, Ephedra Gerardiana",
+      "best_time_to_visit": "May- October",
+      "access": {
+        "by_air": "Nearest airport is Leh.",
+        "by_rail": "The nearest Railway Stations are Jammu Tawi and Kalka. One can hire a cab for Leh/ Hemis NP. The distance from Jammu to Leh is about 800km, takes 15-16 hours and passes through picturesque route via Leh-Manali highway.",
+        "by_road": "Nearest town Leh is well connected to major cities and places by road network. From Leh Take the Keylong-Leh road to Tso Kar, via Upshi junction.",
+        "by_sea": null
+      },
+      "stay": "Camp sites available Inner Line Permit to be taken from the District Commissioner’s (DC) office in Leh.",
+      "office_address": "Wildlife Warden, Near Council Office, Leh",
+      "contact": "Phone: 01982-252171, 9419168155 Email: wildlifewardenleh@gmail.com",
+      "centroid": {
+        "lat": 33.473539,
+        "lng": 78.535481
+      },
+      "zones": [],
+      "source_gids": [
+        "622"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "MOEF Map",
+      "slug": "changthang-cold-desert-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-521",
+      "wii_code": "RJ01",
+      "name": "Desert National Park",
+      "official_name": "Desert NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "RJ",
+      "state_name": "Rajasthan",
+      "state_slug": "rajasthan",
+      "district": "Jaisalmer, Barmer",
+      "circle": null,
+      "division": "Jaisalmer Wildlife",
+      "census_2011_state_code": "08",
+      "census_2011_district_code": "115",
+      "area_sqkm": 3162,
+      "area_ha": 3162,
+      "established_year": 1992,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "desert",
+      "biogeographic_zone_label": "Desert",
+      "biogeographic_zone_raw": "Desert Zone",
+      "habitat": "Desert vegetation",
+      "fauna_highlights": "Desert Fox, Bengal Fox, Chinkara, Wolf, Desert Cat, Blackbuck, Bluebull; Great Indian Bustard, Demoiselle Crane, Macqueen’s Bustard, Honey Buzzard; Russell’s Viper, Saw-Scaled Viper, Desert Monitor Lizard, Spiny-tailed Lizard, Common Krait, Persian G",
+      "flora_highlights": "Ronj, Khair, Rohira, Dhok, Khejri, Ber, Aak, Sewan Grass, Commiphora wightii, Ammannia desertorum, Acacia Spp., Dipcadi erythraeum, Enneatogon Spp., Ephedra foliata, Glossonema varians, Heliotropium rariflorum, Limeum indicum, Rhynchosia schimpari, Sedde",
+      "best_time_to_visit": "November-February",
+      "access": {
+        "by_air": "Jaisalmer (60 km)",
+        "by_rail": "Jaisalmer (50 km)",
+        "by_road": "Jaisalmer (50 km)",
+        "by_sea": null
+      },
+      "stay": "Private resorts, hotels and all kinds of accomodation hotels available in Jaisalmer.",
+      "office_address": "Principal Chief Conservators of Forests & Chief Wildlife Warden, Rajasthan",
+      "contact": "Phone: 9413355936, 0141-2700151 Email: pccf.cwlw.forest@rajasthan.gov.in",
+      "centroid": {
+        "lat": 26.35999,
+        "lng": 70.534411
+      },
+      "zones": [],
+      "source_gids": [
+        "521"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "desert-national-park"
+    },
+    {
+      "id": "pa-573",
+      "wii_code": "UK02",
+      "name": "Gangotari National Park",
+      "official_name": "Gangotri NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "UK",
+      "state_name": "Uttarakhand",
+      "state_slug": "uttarakhand",
+      "district": "Uttarkashi",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "05",
+      "census_2011_district_code": "065",
+      "area_sqkm": 2390.02,
+      "area_ha": null,
+      "established_year": 1989,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "himalaya",
+      "biogeographic_zone_label": "Himalaya",
+      "biogeographic_zone_raw": "Himalayan zone",
+      "habitat": "Moist Deodar forest; Western mixed coniferous forest; Himalayan temperate parkland; pastures; River Blue Pine forest; Low-level Blue Pine forest; Dry temperate Deodar forest; Alpine pasture; Dwarf Juniper scrub",
+      "fauna_highlights": "Snow Leopard, Leopard, Himalaya Black Bear, Brown Bear, Musk Deer, Bharal, Himalayan Tahr, Serow, Red Fox, Yellow-throated Marten, Royale’s Pika; Monal Pheasant, Himalayan Snowcock, Bearded Vulture, Snow Partridge, Python, Common Krait, Indian Cobra, H",
+      "flora_highlights": "Spruce, Deodar, Chir Pine, Rhododendrons, Oak, Fir, Aconitum atrox, Orchis habemioides, Picrohiza kurroa",
+      "best_time_to_visit": "April-July, September-November",
+      "access": {
+        "by_air": "Nearest airport is Jolly Grant Airport, Dehradun, from where the park is about 5-6 hrs drive",
+        "by_rail": "Nearest railway station is Dehradun Railway Station",
+        "by_road": "Uttarkashi is well connected with road network",
+        "by_sea": null
+      },
+      "stay": "Forest Guest House, Local Hotels, Lodges and Homestays are easily available in nearby areas due to popular tourist destination.",
+      "office_address": "Office of Deputy Director Gangotri National Park Kot Bangla, Uttarkashi 249193",
+      "contact": "Phone: 01374-222695 Email: ddgnp-forest-uk@nic.in",
+      "centroid": {
+        "lat": 31.09209,
+        "lng": 79.121252
+      },
+      "zones": [],
+      "source_gids": [
+        "573"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "gangotari-national-park"
+    },
+    {
+      "id": "pa-387",
+      "wii_code": "HP17",
+      "name": "Kibber Wildlife Sanctuary",
+      "official_name": "Kibber Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "state_slug": "himachal-pradesh",
+      "district": "Lahul & Spiti",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "02",
+      "census_2011_district_code": "025",
+      "area_sqkm": 2220.12,
+      "area_ha": null,
+      "established_year": 1992,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "trans-himalaya",
+      "biogeographic_zone_label": "Trans-Himalaya",
+      "biogeographic_zone_raw": "Trans-Himalaya",
+      "habitat": "Dry Temperate Zone (3275 to 4000 meters): The woody species occur only in small patches the value of which lie in their leafy folder, Firewood and as secondary timber.",
+      "fauna_highlights": "Snow Leopard, Ibex, Bharal, Red Fox, Himalayan Wolf, Tibetian Wild Ass, Lynx; Golden Eagle, Snow Cock, Chukor, Goldfinch, Himalayan Griffon, Brahminy Duck, Horned Lark",
+      "flora_highlights": "Juniperus macropoda",
+      "best_time_to_visit": "May-September",
+      "access": {
+        "by_air": "Kullu, Bhuntar (250Km",
+        "by_rail": "Shimla (456 Km)",
+        "by_road": "Shimla to Rampur Bushahr(140Km), on to Tabo (256Km) then to Kaza(40Km) and on to Kibbar village(15Km) then on foot to sanctuary (3-4 km). Alternatively, Shimla to Manali (280Km) and from Manali to Kaza approximately 175 Km. Then to Kibber village (15Km)",
+        "by_sea": null
+      },
+      "stay": "Forest bunkers at Tashi gang, Langch, Forest Inspection hut Kaza, forest Guard Hut, Kaza, private hotels in KIbber village",
+      "office_address": "Range Forest Officer (WL), Kaza",
+      "contact": "Telephone No. 01906-222207",
+      "centroid": {
+        "lat": 32.446216,
+        "lng": 78.167105
+      },
+      "zones": [],
+      "source_gids": [
+        "387"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "kibber-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-557",
+      "wii_code": "TS04",
+      "name": "Nagarjunsagar-Srisailam Tiger Reserve",
+      "official_name": "Amrabad (Nagarjunasagar-Srisailam)",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "TS",
+      "state_name": "Telangana",
+      "state_slug": "telangana",
+      "district": "Mahbubnagar, Nalgonda",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "36",
+      "census_2011_district_code": "536",
+      "area_sqkm": 2166.37,
+      "area_ha": 452288.45,
+      "established_year": 1978,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "deccan-peninsula",
+      "biogeographic_zone_label": "Deccan Peninsula",
+      "biogeographic_zone_raw": "Deccan Peninsula",
+      "habitat": "Southern tropical dry mixed deciduous forest, Hardwickia forest and Deccan thorn scrub forests",
+      "fauna_highlights": "Tiger, Leopard, Sloth Bear, Dhole, Indian Pangolin, Spotted Deer, Sambar, Mouse Deer, Blackbuck, Chinkara, Four-horned Antelope; Pied Cuckoo, Yellow Wagtail, Wood Sandpiper, Crested Lark, Yellow-fronted Woodpecker, Indian Peafowl; Mugger, Indian Python,",
+      "flora_highlights": "Anogeissus latifolia, Cleistanthus collinus, Terminalia Spp., Pterocarpus marsupium, Hardwickia binata, Boswellia serrata, Tectona grandis, Mundulea sericea, Albizia Spp",
+      "best_time_to_visit": "November-June",
+      "access": {
+        "by_air": "Hyderabad (316 km)",
+        "by_rail": "Kurnool (105 km)",
+        "by_road": "Hyderabad – Ramagundam – Manthani (280 km)",
+        "by_sea": null
+      },
+      "stay": "Forest rest houses and local resorts.",
+      "office_address": "Field Director, Project Tiger, Sunnbipenta Srisailam 5181102",
+      "contact": "Phone: 08524-86098",
+      "centroid": {
+        "lat": 16.358825,
+        "lng": 78.978199
+      },
+      "zones": [],
+      "source_gids": [
+        "557"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "nagarjunsagar-srisailam-tiger-reserve"
+    },
+    {
+      "id": "pa-569",
+      "wii_code": "UP06",
+      "name": "Hastinapur Wildlife Sanctury",
+      "official_name": "Hastinapur",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "UP",
+      "state_name": "Uttar Pradesh",
+      "state_slug": "uttar-pradesh",
+      "district": "Muzaffarnagar, Meerut",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "09",
+      "census_2011_district_code": "187",
+      "area_sqkm": 2073,
+      "area_ha": null,
+      "established_year": 1986,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "gangetic-plain",
+      "biogeographic_zone_label": "Gangetic Plain",
+      "biogeographic_zone_raw": "Gangetic Plain",
+      "habitat": "Dry mixed deciduous forest and scrub, dry tropical (Khair–Sissoo) riverine forest, dry grassland",
+      "fauna_highlights": "Jungle Cat, Wolf, Wild Boar, Sambar, Spotted Deer, Bluebull, Leopard, Striped Hyaena,; Short-toed Snake Eagle, Egyptian Vulture White-eyed Buzzard, Black-shouldered Kite, Black Kite, Shikra, Western Marsh Harrier, Spotted Owlet, Indian Grey Hornbill, Pai",
+      "flora_highlights": "Babool, Euphorbias, Seemal, Neem, Khajoor, Ber, Sheesham",
+      "best_time_to_visit": "October-March",
+      "access": {
+        "by_air": "Delhi (110 km)",
+        "by_rail": "Meerut (40 km)",
+        "by_road": "Meerut",
+        "by_sea": null
+      },
+      "stay": "Online booking of rest house available at https://www.upecotourism.in/",
+      "office_address": "Office of the Principal Chief Conservator of Forests (PCCF), 17, Rana Pratap Marg, Lucknow, (U.P.), 226001",
+      "contact": "Fax No. : 0522-2206168 (Fax) Email ID. : pccf-up@nic.in",
+      "centroid": {
+        "lat": 29.176117,
+        "lng": 78.065691
+      },
+      "zones": [],
+      "source_gids": [
+        "569"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "hastinapur-wildlife-sanctury"
+    },
+    {
+      "id": "pa-527",
+      "wii_code": "SK01",
+      "name": "Khangchendzonga National Park",
+      "official_name": "Khangchendzonga National Park",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "SK",
+      "state_name": "Sikkim",
+      "state_slug": "sikkim",
+      "district": "North District, West District",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "11",
+      "census_2011_district_code": "241",
+      "area_sqkm": 1784,
+      "area_ha": null,
+      "established_year": 1977,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "himalaya",
+      "biogeographic_zone_label": "Himalaya",
+      "biogeographic_zone_raw": "East Himalaya",
+      "habitat": "Seasonally dry, deciduous woodlands (in the lower foothills), through rich subtropical and temperate broadleaved forests (in the middle hills), to subalpine coniferous forests and highland meadows",
+      "fauna_highlights": "Snow Leopard, Asiatic Black Bear, Barking Deer, Musk Deer, Red Panda; Blood Pheasant, Satyr Tragopan, Himalayan Monal, Kalij Pheasant, Snow Partridge, Tibetan Snowcock, Hill Partridge; King Cobra",
+      "flora_highlights": "Silver Fir, Hemlock, Anoectolchilus sikkimensis, Aphyllorchis montana, Cypripedium himalaicum, Vanda pumila",
+      "best_time_to_visit": "March to late May, September to mid- December",
+      "access": {
+        "by_air": "Bagdogra Airport, Siliguri to Yuksam 156 km approx.",
+        "by_rail": "New Jalpaiguri (NJP) 146 km approx.",
+        "by_road": "Gangtok (50 km)",
+        "by_sea": null
+      },
+      "stay": "Hotels, Guest Houses, Resorts and local homestays are available in Gangtok and nearby towns such as Yuksom and Chungthan.",
+      "office_address": "Secretary,Forest and Environment Department, Government of Sikkim Forest Secretariat, Deorali - 737102 Gangtok, East Sikkim",
+      "contact": "Email: pccf-fewd@sikkim.gov.in , sik@envis.nic.in Tel (O) : 03592 -281877",
+      "centroid": {
+        "lat": 27.653281,
+        "lng": 88.338885
+      },
+      "zones": [],
+      "source_gids": [
+        "527"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "khangchendzonga-national-park"
+    },
+    {
+      "id": "pa-359",
+      "wii_code": "CG03",
+      "name": "Kangerghati National Park",
+      "official_name": "Guru Ghasidas (Sanjay) National Park",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "CG",
+      "state_name": "Chhattisgarh",
+      "state_slug": "chhattisgarh",
+      "district": "Bastar",
+      "circle": null,
+      "division": "Jagdalpur",
+      "census_2011_state_code": "22",
+      "census_2011_district_code": "411",
+      "area_sqkm": 1440.71,
+      "area_ha": null,
+      "established_year": 1981,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "deccan-peninsula",
+      "biogeographic_zone_label": "Deccan Peninsula",
+      "biogeographic_zone_raw": "Eastern Highlands: Chota Nagpur Plateau",
+      "habitat": "Sub-tropical vegetation, deciduous trees",
+      "fauna_highlights": "Tiger, Leopard, Bluebull, Chinkara, Sambar, Four-horned Antelope, Spotted Deer, Sloth Bear; Red-headed Vulture, Lesser Adjutant",
+      "flora_highlights": "Shorea robusta, Terminalaia alata, Pterocarpus marsupium, Dendrocalamus strictus, Diospyros melanoxylon",
+      "best_time_to_visit": "November to May",
+      "access": {
+        "by_air": "By air: The closest airport is at Jabalpur, 200 km away. The airport at Ranchi is 250 km away. By rail: Jaora railway station is 20 km from the park. By road: Guru Ghasi Das National Park is on the road network.",
+        "by_rail": null,
+        "by_road": null,
+        "by_sea": null
+      },
+      "stay": "Rest houses Contact the Range Officer or the Wildlife Warden for reservations",
+      "office_address": "Director Guru Ghasidas National Park Baikunthpur",
+      "contact": "Email: ggdru_bkp@yahoo.com",
+      "centroid": {
+        "lat": 18.844114,
+        "lng": 82.012673
+      },
+      "zones": [],
+      "source_gids": [
+        "359"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "kangerghati-national-park"
+    },
+    {
+      "id": "pa-204",
+      "wii_code": "OD10",
+      "name": "Gahiramatha Marine Sanctuary",
+      "official_name": "Gahirmatha (Marine)",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "OD",
+      "state_name": "Odisha",
+      "state_slug": "odisha",
+      "district": "Kendrapara",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "21",
+      "census_2011_district_code": "380",
+      "area_sqkm": 1435,
+      "area_ha": 1435,
+      "established_year": 1997,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "coasts",
+      "biogeographic_zone_label": "Coasts",
+      "biogeographic_zone_raw": "Coastal",
+      "habitat": "Mangrove",
+      "fauna_highlights": "Wild Boar, Barking Deer, Sloth Bear, Leopard, Sambar, Wild Dog, Fishing Cat, Irrawaddy Dolphin; Olive Ridley Sea Turtle",
+      "flora_highlights": "Bija, Sal, Asan, Aanla, Dhaura, Amla, Bela, Dhaura, Jamu, Kadamba, Kanchan, Kangara, Karanja, Kasi, Kendu, Kurum, Kusum, Mahul, Mango, Mundi, Phasi, Sidha, Simul, Teak",
+      "best_time_to_visit": "November-March",
+      "access": {
+        "by_air": "Bhubaneswar (75 km)",
+        "by_rail": "Bhadrak (49 km)",
+        "by_road": "Chandbali or Rajnagar from Kolkata-Chennai highway (NH5)",
+        "by_sea": null
+      },
+      "stay": "Port guest house (Chandbali, Dhamra) DRDO guest house OTDC Dangmal Forest Rest House PWD guest house (Rajnagar",
+      "office_address": "Principal Chief Conservator of Forests & Chief Wildlife Warden, Odisha Prakruti Bhawan, Plot no-1459, Green Park Nursery, Saheed Nagar, Bhubaneswar 751007 Phone: 0674-2549553/2549558 Email: contact@ecotourodisha.com",
+      "contact": "Principal Chief Conservator of Forests & Chief Wildlife Warden, Odisha Prakruti Bhawan, Plot no-1459, Green Park Nursery, Saheed Nagar, Bhubaneswar 751007 Phone: 0674-2549553/2549558 Email: contact@ecotourodisha.com",
+      "centroid": {
+        "lat": 20.536592,
+        "lng": 87.000948
+      },
+      "zones": [],
+      "source_gids": [
+        "204"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "gahiramatha-marine-sanctuary"
+    },
+    {
+      "id": "pa-203",
+      "wii_code": "OD20",
+      "name": "Simlipal Wildlife Sanctuary",
+      "official_name": "Simlipal",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "OD",
+      "state_name": "Odisha",
+      "state_slug": "odisha",
+      "district": "Mayurbhanj",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "21",
+      "census_2011_district_code": "380",
+      "area_sqkm": 1354.3,
+      "area_ha": 1354.3,
+      "established_year": 1979,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "deccan-peninsula",
+      "biogeographic_zone_label": "Deccan Peninsula",
+      "biogeographic_zone_raw": "Deccan Peninsula/Gangetic Plain",
+      "habitat": "Deciduous forest, dry deciduous forest",
+      "fauna_highlights": "Tiger, Leopard, Four-horned Antelope, Striped Hyaena, Wolf, Sambar, Spotted Deer, Mouse Deer, Gaur, Asian Elephant, Giant Squirrel; Red Junglefowl, Hill Mynah, Peafowl, Alexandrine Parakeet, Crested Serpent Eagle, Grey Hornbill, Malabar Pied Hornbill; Mu",
+      "flora_highlights": "Red Silk Cotton, Sal, Eucalyptus, Asan, Dharua, Bija, Haldu, Mundi, Kusum, Sissoo, Harida, Bahada, Moi, Teak, Kendu, Sidha, Simul, Jamun, Arjun, Amla, Bandhan, Sunari, Khair, Karla, Kumbhi, Chara, Siris, Bheru, Bana Khajuri, Kurei, Gange siuli, Gindhi, S",
+      "best_time_to_visit": "Round the year",
+      "access": {
+        "by_air": "Bhubaneswar (125 km)",
+        "by_rail": "Nuapada Road",
+        "by_road": "30 km from Nuapada",
+        "by_sea": null
+      },
+      "stay": "Forest rest houses (Tikarpara, Baghmunda, Purunakote) Eco-cottages (Chhotkei, Purunakote, Baghmunda) Luxury tents (Tarava, Tikarpada, Chhotkei, Baliput).",
+      "office_address": "Field Director, Similipal Tiger Reserve Baripada, Mayurbhanj District",
+      "contact": "Phone: 06792-252593",
+      "centroid": {
+        "lat": 21.809099,
+        "lng": 86.349183
+      },
+      "zones": [],
+      "source_gids": [
+        "203"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "simlipal-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-357",
+      "wii_code": "BR05",
+      "name": "Kaimur Sanctuary",
+      "official_name": "Kaimur Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "BR",
+      "state_name": "Bihar",
+      "state_slug": "bihar",
+      "district": "Rohtas, Kaimur (Bhabua)",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "19",
+      "census_2011_district_code": "327",
+      "area_sqkm": 1342,
+      "area_ha": 1638,
+      "established_year": 1982,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "gangetic-plain",
+      "biogeographic_zone_label": "Gangetic Plain",
+      "biogeographic_zone_raw": "Lower Gangetic Plains",
+      "habitat": "Moist deciduous forest",
+      "fauna_highlights": "Tiger, Leopard, Wild Boar, Sloth Bear, Sambar, Spotted Deer, Four-horned Antelope, Bluebull; Peafowl, Grey partridge, Paradise Flycatcher, Greater Spotted Eagle, Pallas’s Fish Eagle, Lesser Kestrel, Ferruginous Duck, Baer’s Pochard, Black-necked Stor",
+      "flora_highlights": "Kendu, Salai, Asan, Bahera, Arjun, Paisar, Mahua, Holarrhena antidysenterica, Zizyphus xylopyrus",
+      "best_time_to_visit": "October and June",
+      "access": {
+        "by_air": "By road: The town nearest to the sanctuary is Bhabua (23 km). By rail: There is a railway station at Sasaram (50 km). By air: Varanasi airport is 112 km from the sanctuary.",
+        "by_rail": null,
+        "by_road": null,
+        "by_sea": null
+      },
+      "stay": "Hotels, Guest Houses available in Kaimur, Mohania, Bhabua. Lot of options available in Varanasi.",
+      "office_address": "Divisional Forest Officer Kaimur",
+      "contact": "Email: kaimurdfo@gmail.com Phone: 9431815038; 06189-224605",
+      "centroid": {
+        "lat": 24.756455,
+        "lng": 83.711582
+      },
+      "zones": [],
+      "source_gids": [
+        "357"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "kaimur-sanctuary"
+    },
+    {
+      "id": "pa-629",
+      "wii_code": "WB06",
+      "name": "Sunderban National Park",
+      "official_name": "Sunderban NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "WB",
+      "state_name": "West Bengal",
+      "state_slug": "west-bengal",
+      "district": "South Twenty Four Parganas",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "19",
+      "census_2011_district_code": "343",
+      "area_sqkm": 1330.1,
+      "area_ha": null,
+      "established_year": 1984,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "coasts",
+      "biogeographic_zone_label": "Coasts",
+      "biogeographic_zone_raw": "East coast",
+      "habitat": "Mangrove forests, mud flats, etc.",
+      "fauna_highlights": "Tiger, Leopard Cat, Spotted Deer, Wild Boar, Fox, Jungle Cat, Flying Fox, Pangolin, Grey Mongoose, Fishing Cat, Gangetic Dolphin; Common Kingfishes, Peregrine Falcon, Jungle Babbler, Cotton Teal, Herring Gull, Caspian Tern, Grey Heron, Rose-ringed Parake",
+      "flora_highlights": "Rhizophora Sp., Bruguiera Sp., Ceriops Sp., Avicennia Sp., Xylocarpus Sp., Nypa Sp., Phoenix Sp., Excoecaria Sp., Aegiceras Sp., Acanthus Sp., Porterasia Sp., Sundari (Heritiera fomes)",
+      "best_time_to_visit": "October-March",
+      "access": {
+        "by_air": "Nearest airport (120 km away) is Netaji Subhas Chandra Bose International Airport, Kolkata.",
+        "by_rail": "Nearest railway station at Canning Railway Station.",
+        "by_road": "Connected by roads from Kolkata.",
+        "by_sea": null
+      },
+      "stay": "Sunder Spotted Deer Tourist Lodge, Sajnekhali, belonging to West Bengal Tourism Development Corporation Ltd.",
+      "office_address": "Department of Tourism New Secretariat Building, 1, K. S. Roy Road, 3rd Floor, Kolkata - 700001,",
+      "contact": "E-Mail : wbtourismpublicity1@gmail.com Toll Free No: 18002121655, 9073386803, 9073386804, 9073327315",
+      "centroid": {
+        "lat": 21.723986,
+        "lng": 88.894565
+      },
+      "zones": [],
+      "source_gids": [
+        "629"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "MOEF Map",
+      "slug": "sunderban-national-park"
+    },
+    {
+      "id": "pa-181",
+      "wii_code": "MP20",
+      "name": "Noradehi WL Sanctuary",
+      "official_name": "Nouradehi",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "MP",
+      "state_name": "Madhya Pradesh",
+      "state_slug": "madhya-pradesh",
+      "district": "Sagar, Damoh, Narsimhapur",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "23",
+      "census_2011_district_code": "465",
+      "area_sqkm": 1197.04,
+      "area_ha": null,
+      "established_year": 1984,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "gangetic-plain",
+      "biogeographic_zone_label": "Gangetic Plain",
+      "biogeographic_zone_raw": "Gangetic plain",
+      "habitat": "Mixed deciduous",
+      "fauna_highlights": "Indian Wolf, Leopard, Striped Hyaena, Sloth Bear, Golden Jackal, Indian Mongoose, Wild Dog, Bluebull, Indian Gazelle, Sambar, Blackbuck, Barking Deer, Common Langur, Rehsus Macaque, Spotted Deer, Wild Boar; Spotted Grey Creeper, Lesser Adjutant, Painted",
+      "flora_highlights": "Teak, Dhaora, Saja, Bhirra, Amla, Tendu, Kusum, Kanak Champa, Karanj, Kaim, Kadamb, Lendia, Mahua, Saptparni, Baans, Lasura, Dhaman, Shisham, Amaltas, Bahera",
+      "best_time_to_visit": "November-June",
+      "access": {
+        "by_air": "nearest airports are Jabalpur, which is about 3-4 hours drive, and Bhopal, which is about 5-6 hours drive",
+        "by_rail": "Nearest railway station is Sagar, which is about 1.5 hours drive",
+        "by_road": "The sanctuary is well connected to the road network",
+        "by_sea": null
+      },
+      "stay": "Forest Rest House and local Hotels, Guest houses are available in Sagar for accomodation purpose.",
+      "office_address": "Divisional Forest Officer Nauradehi Wildlife Sanctuary, Sagar",
+      "contact": "Phone: +91 7582 236867 Email: dfowlndehi@mp.gov.in",
+      "centroid": {
+        "lat": 23.399252,
+        "lng": 79.222484
+      },
+      "zones": [],
+      "source_gids": [
+        "181"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "noradehi-wl-sanctuary"
+    },
+    {
+      "id": "pa-323",
+      "wii_code": "AP05",
+      "name": "Gundla Brahmeswaram Wildlife Sanctuary",
+      "official_name": "Gundla Brahmeswaram",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "AP",
+      "state_name": "Andhra Pradesh",
+      "state_slug": "andhra-pradesh",
+      "district": "Kurnool and Prakasam",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "37",
+      "census_2011_district_code": "552",
+      "area_sqkm": 1193.68,
+      "area_ha": null,
+      "established_year": 1990,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "deccan-peninsula",
+      "biogeographic_zone_label": "Deccan Peninsula",
+      "biogeographic_zone_raw": "Eastern Ghats",
+      "habitat": "Mixed deciduous forests",
+      "fauna_highlights": "Sloth Bear, Wild Dog, Striped Hyaena, Jungle Cat, Grey Langur, Bonnet Macaque, Pangolin, Sambar, Bluebull, Fourhorned Antelope, Chinkara; Indian Peafowl, Jungle Bush Quail, Grey Junglefowl, Little Grebe, Spotted Dove, Asian Emerald Dove, Yellow-footed Gr",
+      "flora_highlights": "Teak, Dalbergia Spp., Boswellia Spp., Shisham, Andug Spp., Pterocarpus Spp., Terminalia Spp., Albizia Spp., Anogeissus Spp., Bamboo",
+      "best_time_to_visit": "October-May",
+      "access": {
+        "by_air": "You can fly up to Hyderabad and drive on to the sanctuary.",
+        "by_rail": "You can travel by a train up to Kurnool (100 km) or Nandyal (30 km).",
+        "by_road": "The nearest city is Kurnool.",
+        "by_sea": null
+      },
+      "stay": "Inspection bungalow at Nandyal, Forest rest house at Diguvametta.",
+      "office_address": "Divisional Forest Officer, Nandyal, Phone: - 08514-242463; Forest Range Officer, G.B.M Range,",
+      "contact": "Divisional Forest Officer, Nandyal, Phone: - 08514-242463; Forest Range Officer, G.B.M Range, Phone: 08514-245785",
+      "centroid": {
+        "lat": 15.64278,
+        "lng": 78.757633
+      },
+      "zones": [],
+      "source_gids": [
+        "323"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "gundla-brahmeswaram-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-135",
+      "wii_code": "GJ08",
+      "name": "North Block Wildlife Sanctuary",
+      "official_name": "Gir Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "GJ",
+      "state_name": "Gujarat",
+      "state_slug": "gujarat",
+      "district": "Amreli",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "24",
+      "census_2011_district_code": "480",
+      "area_sqkm": 1153.42,
+      "area_ha": null,
+      "established_year": 1965,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "semi-arid",
+      "biogeographic_zone_label": "Semi-Arid",
+      "biogeographic_zone_raw": "Semi-arid: Gujarat Rajputana",
+      "habitat": "Dry teak forest",
+      "fauna_highlights": "Asiatic Lion, Leopard, Striped Hyaena, Spotted Deer, Bluebull, Sambar, Wild Boar, Black-naped Hare; more than 300 species of bird, including Red-headed Vulture, Mottled Wood Owl, Black-hooded Oriole, Crested Tree Swift; Marsh Crocodile, Star Tortoise, Mo",
+      "flora_highlights": "More than 500 plant species in all have been identified in Gir, including 132 tree species, of which Teak is dominant.",
+      "best_time_to_visit": "December-April",
+      "access": {
+        "by_air": "The closest airport is at Diu, 95 km away. There are airports at Bhavnagar, Junagadh and Rajkot also.",
+        "by_rail": "The park is 45 km from Veraval, the closest railway station. The major cities of Gujarat are well connected by rail to each other and to the metropolitan cities of India.",
+        "by_road": "The nearest city is Junagadh, which is well connected to the major cities of Gujarat.",
+        "by_sea": null
+      },
+      "stay": "Sinh Sadan Guest House, Resorts near the park.",
+      "office_address": "Deputy Conservator of Forests, Wildlife Division, Sasan Gir, Junagadh",
+      "contact": "Telephone: 02877-285621",
+      "centroid": {
+        "lat": 21.28851,
+        "lng": 71.046969
+      },
+      "zones": [],
+      "source_gids": [
+        "135"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "north-block-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-148",
+      "wii_code": "GJ08",
+      "name": "Gir Wildlife Sanctuary",
+      "official_name": "Gir Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "GJ",
+      "state_name": "Gujarat",
+      "state_slug": "gujarat",
+      "district": "Gir Somnath",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "24",
+      "census_2011_district_code": "729",
+      "area_sqkm": 1153.42,
+      "area_ha": null,
+      "established_year": 1965,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "semi-arid",
+      "biogeographic_zone_label": "Semi-Arid",
+      "biogeographic_zone_raw": "Semi-arid: Gujarat Rajputana",
+      "habitat": "Dry teak forest",
+      "fauna_highlights": "Asiatic Lion, Leopard, Striped Hyaena, Spotted Deer, Bluebull, Sambar, Wild Boar, Black-naped Hare; more than 300 species of bird, including Red-headed Vulture, Mottled Wood Owl, Black-hooded Oriole, Crested Tree Swift; Marsh Crocodile, Star Tortoise, Mo",
+      "flora_highlights": "More than 500 plant species in all have been identified in Gir, including 132 tree species, of which Teak is dominant.",
+      "best_time_to_visit": "December-April",
+      "access": {
+        "by_air": "The closest airport is at Diu, 95 km away. There are airports at Bhavnagar, Junagadh and Rajkot also.",
+        "by_rail": "The park is 45 km from Veraval, the closest railway station. The major cities of Gujarat are well connected by rail to each other and to the metropolitan cities of India.",
+        "by_road": "The nearest city is Junagadh, which is well connected to the major cities of Gujarat.",
+        "by_sea": null
+      },
+      "stay": "Sinh Sadan Guest House, Resorts near the park.",
+      "office_address": "Deputy Conservator of Forests, Wildlife Division, Sasan Gir, Junagadh",
+      "contact": "Telephone: 02877-285621",
+      "centroid": {
+        "lat": 21.129565,
+        "lng": 70.840759
+      },
+      "zones": [],
+      "source_gids": [
+        "148"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "gir-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-319",
+      "wii_code": "AP14",
+      "name": "Sri Lankamalleswara Wildlife Sanctuary",
+      "official_name": "Sri Penusila Narasimha",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "AP",
+      "state_name": "Andhra Pradesh",
+      "state_slug": "andhra-pradesh",
+      "district": "Y.S.R.",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "37",
+      "census_2011_district_code": "551",
+      "area_sqkm": 1030.85,
+      "area_ha": null,
+      "established_year": 1997,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "deccan-peninsula",
+      "biogeographic_zone_label": "Deccan Peninsula",
+      "biogeographic_zone_raw": "Deccan Peninsula",
+      "habitat": "Dry evergreen forest",
+      "fauna_highlights": "Leopard, Spotted Deer, Bluebull, Four-horned Antelope, Sloth Bear, Grey Wolf, Jackal, Wild Boar, Jerdon’s Courser, Yellow-throated Bulbul; Garden Lizard, Indian Python, Common Cobra, Common Sand Boa, Russell’s Viper, Sawscaled Viper, Common Wolf Snak",
+      "flora_highlights": "Acacia Spp., Cassia Spp., Pongamia Spp., Carissa Spp.",
+      "best_time_to_visit": "October-March",
+      "access": {
+        "by_air": "You can fly up to Tirupati.",
+        "by_rail": "There is a railway station at Nellore.",
+        "by_road": "Nellore is the nearest town.",
+        "by_sea": null
+      },
+      "stay": "Forest guest house and Inspection Bungalow at Nellore.",
+      "office_address": "Divisional Forest Officer (Wildlife Management) Sullurpet, District Nellore Phone: 08623-62158",
+      "contact": "Divisional Forest Officer (Wildlife Management) Sullurpet, District Nellore Phone: 08623-62158",
+      "centroid": {
+        "lat": 14.585637,
+        "lng": 78.930179
+      },
+      "zones": [],
+      "source_gids": [
+        "319"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "sri-lankamalleswara-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-430",
+      "wii_code": "KA14",
+      "name": "Cauvery Wildlife Sanctuary",
+      "official_name": "Cauvery",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "state_slug": "karnataka",
+      "district": "Chamarajanagar",
+      "circle": null,
+      "division": "Cauvery Wild Life Sanctuary",
+      "census_2011_state_code": "29",
+      "census_2011_district_code": "569",
+      "area_sqkm": 1027.53,
+      "area_ha": 1027.53,
+      "established_year": 1987,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "western-ghats",
+      "biogeographic_zone_label": "Western Ghats",
+      "biogeographic_zone_raw": "Western Ghats",
+      "habitat": "The sanctuary mainly consists of dry deciduous forest, southern tropical dry thorn and riverine forests.",
+      "fauna_highlights": "Tiger, Elephant, Wild Boar, Leopard, Dhole, Spotted Deer, Barking Deer, Sambar, Four-horned Antelope, Black-naped Hare, Chevrotain, Common Langur, Bonnet Macaque, Ratel, Malabar Giant Squirrel, Grizzled Giant Squirrel, Smooth-coated Otter; Indian Courser",
+      "flora_highlights": "Terminalia arjuna, Jambul, Albizia amara, Feronia Sp., Tamarindus indica, Mangifera indica, Hardwickia binata, Acacia amata",
+      "best_time_to_visit": "October-April",
+      "access": {
+        "by_air": "Mysore",
+        "by_rail": "Mysore",
+        "by_road": "Mysore, 80kms",
+        "by_sea": null
+      },
+      "stay": "Accommodation is available at camps nearby.",
+      "office_address": "Deputy Conservator of Forests, Kollegal",
+      "contact": "Telephone: 08224-253027, 80-2235 2424, feedback@karnatakatourism.org",
+      "centroid": {
+        "lat": 12.18015,
+        "lng": 77.46857
+      },
+      "zones": [],
+      "source_gids": [
+        "430"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "cauvery-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-322",
+      "wii_code": "AP01",
+      "name": "Papikonda National Park",
+      "official_name": "Papikonda NP",
+      "designation": "national_park",
+      "designation_label": "National Park",
+      "raw_categories": [
+        "National Park"
+      ],
+      "state_code": "AP",
+      "state_name": "Andhra Pradesh",
+      "state_slug": "andhra-pradesh",
+      "district": "East & West Godavari",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "37",
+      "census_2011_district_code": "545",
+      "area_sqkm": 1012.86,
+      "area_ha": null,
+      "established_year": 2008,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "deccan-peninsula",
+      "biogeographic_zone_label": "Deccan Peninsula",
+      "biogeographic_zone_raw": "Eastern Ghats",
+      "habitat": "Moist deciduous forest, dry deciduous forest",
+      "fauna_highlights": "Tiger, Leopard, Rusty-spotted Cat, Jungle Cat, Sloth Bear, Wild Boar, Ratel, Spotted Deer, Sambar, Barking Deer, Mouse Deer, Gaur, Bluebull, Four-horned Antelope, Rhesus Macaque, Bonnet Macaque, Grey Langur; Black-bellied Tern, Pale-capped pigeon, Yellow",
+      "flora_highlights": "Pterocarpus marsupium, Terminalia Tomentosa, Terminalia arjuna, Adina cordifolia, Sterculia urens, Magnifera indica, Anogeissus latifolia",
+      "best_time_to_visit": "October-May",
+      "access": {
+        "by_air": "You can fly up to Rajahmundry.",
+        "by_rail": "Rajahmundry railway station is 50 km from the sanctuary.",
+        "by_road": "The nearest town is Rajahmundry.",
+        "by_sea": null
+      },
+      "stay": "Forest rest houses (Rajahmundry, Maredumilli, Kannapuram).",
+      "office_address": "Divisional Forest Officer (Wildlife Management), Rajahmundry Phone: 0883-2478643",
+      "contact": "Forest Range Officer, Rampachodavaram Phone: 08864-243705",
+      "centroid": {
+        "lat": 17.480325,
+        "lng": 81.487871
+      },
+      "zones": [],
+      "source_gids": [
+        "322"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "papikonda-national-park"
+    },
+    {
+      "id": "pa-382",
+      "wii_code": "HP11",
+      "name": "Dhauladhar Wildlife Sanctuary",
+      "official_name": "Dhauladhar Wildlife Sanctuary",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "state_slug": "himachal-pradesh",
+      "district": "Kangra",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "02",
+      "census_2011_district_code": "024",
+      "area_sqkm": 982.86,
+      "area_ha": null,
+      "established_year": 1994,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "himalaya",
+      "biogeographic_zone_label": "Himalaya",
+      "biogeographic_zone_raw": "Himalaya",
+      "habitat": "Western mixed coniferous forest with deodar, fir, spruce and blue pine, oaks and alpine pastures.",
+      "fauna_highlights": "Musk Deer, Himalayan Black Bear, Serow, Himalayan Weasel, Himalayan Palm Civet; Cheer Pheasant, Western Tragopan, Speckled Wood-Pigeon, Himalayan Woodpecker, Gold-billed Magpie, Himalayan Tree Creeper, Himalayan Slaty Headed Parakeet, Himalayan Tree Pie",
+      "flora_highlights": "Cedrus deodara, Picea smithiana, Abies pindrow Pinus wallichiana, Quercus dilatate, Quercus semicarpifolia",
+      "best_time_to_visit": "April-October",
+      "access": {
+        "by_air": "Kullu(127Km)",
+        "by_rail": "Jogindernagar (30Km).",
+        "by_road": "From Chandigarh-Palampur-Baijnath and on to the sanctuary on foot. Shimla-Mandi-Barot (near the sanctuary) (205Km).",
+        "by_sea": null
+      },
+      "stay": null,
+      "office_address": "Range Forest Officer (WL) Khajjiar, DFO(WL) Chamba",
+      "contact": "Telephone No. 01899-222639",
+      "centroid": {
+        "lat": 32.263406,
+        "lng": 76.904426
+      },
+      "zones": [],
+      "source_gids": [
+        "382"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "dhauladhar-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-582",
+      "wii_code": "UK10",
+      "name": "Kedarnath Wildlife Sanctuary",
+      "official_name": "Kedarnath",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "UK",
+      "state_name": "Uttarakhand",
+      "state_slug": "uttarakhand",
+      "district": "Rudraprayag, Chamoli",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "05",
+      "census_2011_district_code": "065",
+      "area_sqkm": 975.2,
+      "area_ha": null,
+      "established_year": 1972,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "himalaya",
+      "biogeographic_zone_label": "Himalaya",
+      "biogeographic_zone_raw": "Himalayan zone",
+      "habitat": "Coniferous, sub-alpine and alpine forests; alpine grasslands; and high-altitude",
+      "fauna_highlights": "Jackal, Red Fox, Himalayan Black Bear, Yellow-Throated Marten, Leopard Cat, Indian Leopard, Snow Leopard, Wild Boar, Himalayan Musk Deer, Barking Deer, Rhesus Macaque, Grey Langur, Hodgsons’s Brown-Toothed Shrew, Red Giant Flying Squirrel, Royle’s Pi",
+      "flora_highlights": "Oak, Rhododendron, Aconitum balfourii, Angelica glauca, Arnebia benthamii, Artemisia maritima, Bergenia stracheyi, Dactylorhiza hatagirea",
+      "best_time_to_visit": "Summer (April-June)",
+      "access": {
+        "by_air": "Nearest airport is Jolly Grant Airport, Dehradun where the park is about 5-6 hrs drive",
+        "by_rail": "Nearest railway stations are Haridwar and Rishkesh",
+        "by_road": "Nearest town is Chopta, which is well connected with road.",
+        "by_sea": null
+      },
+      "stay": "Forest rest house, Gopeshwer city, GMVN and hotels in Tugnath).",
+      "office_address": "Divisional Forest Officer, Kedarnarh Wildlife Division Lansdowne",
+      "contact": "Phone: 01372-252149 Email: dfokedar-forest-uk@nic.in",
+      "centroid": {
+        "lat": 30.606462,
+        "lng": 79.174269
+      },
+      "zones": [],
+      "source_gids": [
+        "582"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "kedarnath-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-449",
+      "wii_code": "KA35",
+      "name": "Sharavathy Wildlife Sanctuary",
+      "official_name": "Sharavathi Valley LTM",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "state_slug": "karnataka",
+      "district": "Shimoga",
+      "circle": null,
+      "division": "Sharavathy Wildlife Sanctuary",
+      "census_2011_state_code": "29",
+      "census_2011_district_code": "569",
+      "area_sqkm": 930.16,
+      "area_ha": 930.16,
+      "established_year": null,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "western-ghats",
+      "biogeographic_zone_label": "Western Ghats",
+      "biogeographic_zone_raw": "Western Ghats",
+      "habitat": "Evergreen, semi-green and moist deciduous forests",
+      "fauna_highlights": "Lion-Tailed Macaque, Tiger, Leopard, Wild Dog, Jackal, Sloth Bear, Spotted Deer, Sambar, Barking Deer, Mouse Deer, Wild Boar, Common Langur, Bonnet Macaque, Malabar Giant Squirrel, Giant Flying Squirrel, Porcupine, Otter, Pangolin",
+      "flora_highlights": "Dipterocarpus indicus, Calophyllum tomentosum, Machilus macrantha, Caryota urens, Aporosa lindleyana, Lagerstroemia lanceolata, Hopea parviflora",
+      "best_time_to_visit": "November-May",
+      "access": {
+        "by_air": "Hubli (207 km)",
+        "by_rail": "Shimoga (115 km)",
+        "by_road": "Sagar (52 km)",
+        "by_sea": null
+      },
+      "stay": "Rest houses and hotels in the area, including near Jog Falls.",
+      "office_address": "Deputy Conservator of Forests, Wildlife Division, D.C. Office Compound, Shimoga 577201",
+      "contact": "Telephone: 08182-22983, 80-2235 2424, feedback@karnatakatourism.org",
+      "centroid": {
+        "lat": 14.052074,
+        "lng": 74.797191
+      },
+      "zones": [],
+      "source_gids": [
+        "449"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "sharavathy-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-188",
+      "wii_code": "MP28",
+      "name": "Ratapani WL Sanctuary",
+      "official_name": "Ratapani",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "MP",
+      "state_name": "Madhya Pradesh",
+      "state_slug": "madhya-pradesh",
+      "district": "Raisen",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "23",
+      "census_2011_district_code": "465",
+      "area_sqkm": 910.64,
+      "area_ha": null,
+      "established_year": 1978,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "gangetic-plain",
+      "biogeographic_zone_label": "Gangetic Plain",
+      "biogeographic_zone_raw": "Gangetic plain",
+      "habitat": "Tropical Dry Deciduous Forest, Tropical Moist Deciduous Forest, Freshwater Reservoir",
+      "fauna_highlights": "Tiger, Leopard, Dhole, Hyaena, Jackal, Fox, Spotted Deer, Sambar, Bluebull, Four-Horned Antelope; Oriental White-Backed Vulture, Long-Billed Vulture, Red-Headed Vulture, Sarus Crane, Painted Stork, Black-Necked Stork, White-Necked Stork",
+      "flora_highlights": "Teak, Bamboo, Chandan, Sal, Dhaora, Tendu, Arjun, Amla, Palas, Salai, Mango, Jamun, Banyan, Ber, Dhok, Jamun, Kadam, Khajur, Khair, grasses",
+      "best_time_to_visit": "November-June",
+      "access": {
+        "by_air": "Nearest airport is Bhopal",
+        "by_rail": "Nearest railway station is Bhopal",
+        "by_road": "Well connected by road network via NH 69 and NH12. Its about 2 hours drive from Bhopal",
+        "by_sea": null
+      },
+      "stay": "Forest Rest House, Delawadi. Other options of private accommodation are available.",
+      "office_address": "Sub Divisional Officer Ratapani Wildlife sanctuary",
+      "contact": "Phone: 07480-224478, 9424790712 Email: dixitramakant@hotmail.com, dfotogunj@ mp.gov.in",
+      "centroid": {
+        "lat": 22.959824,
+        "lng": 77.703197
+      },
+      "zones": [],
+      "source_gids": [
+        "188"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "ratapani-wl-sanctuary"
+    },
+    {
+      "id": "pa-440",
+      "wii_code": "KA26",
+      "name": "Malai Mahadeshwara Wildlife Sanctuary",
+      "official_name": "Malai Mahadeshwara",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "state_slug": "karnataka",
+      "district": "Chamarajanagar",
+      "circle": null,
+      "division": "Malai Mahadeshwara Wildlife Sanctuary",
+      "census_2011_state_code": "29",
+      "census_2011_district_code": "569",
+      "area_sqkm": 906.19,
+      "area_ha": 906.19,
+      "established_year": 2013,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "western-ghats",
+      "biogeographic_zone_label": "Western Ghats",
+      "biogeographic_zone_raw": "Western Ghats",
+      "habitat": "The predominant forest type of the sanctuary is dry and moist deciduous forests.",
+      "fauna_highlights": "Indian Elephant, Tiger, Gaur, Wild Boar, Leopard, Dhole, Spotted Deer, Barking Deer, Sambar, Four-horned Antelope, Black-naped Hare, Chevrotain, Common Langur, Bonnet Macaque, Ratel; Kollegal Ground Gecko",
+      "flora_highlights": "Anogeissus latifolia, Boswelia serrata, Chloroxylon swietinia",
+      "best_time_to_visit": "Round the year",
+      "access": {
+        "by_air": "Bengaluru (242km)",
+        "by_rail": "Mysore (130km)",
+        "by_road": "Kollegal (78km)",
+        "by_sea": null
+      },
+      "stay": "Many private hotels, Guest houses are available in nearby towns such as Kollegal, Chamrajnagar for accomodation purposes.",
+      "office_address": "Deputy Conservator of Forests, Cauvery WLD, Kollegal",
+      "contact": "Telephone: 80-2235 2424, feedback@karnatakatourism.org",
+      "centroid": {
+        "lat": 11.960092,
+        "lng": 77.459634
+      },
+      "zones": [],
+      "source_gids": [
+        "440"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "malai-mahadeshwara-wildlife-sanctuary"
+    },
+    {
+      "id": "pa-552",
+      "wii_code": "TS06",
+      "name": "Kawal Wildlife Sanctuary",
+      "official_name": "Kawal",
+      "designation": "wildlife_sanctuary",
+      "designation_label": "Wildlife Sanctuary",
+      "raw_categories": [
+        "Sanctuary"
+      ],
+      "state_code": "TS",
+      "state_name": "Telangana",
+      "state_slug": "telangana",
+      "district": "Adilabad",
+      "circle": null,
+      "division": null,
+      "census_2011_state_code": "36",
+      "census_2011_district_code": "536",
+      "area_sqkm": 892.23,
+      "area_ha": 131609.3,
+      "established_year": 1965,
+      "notification_no": null,
+      "notification_date": null,
+      "notification_year": null,
+      "biogeographic_zone": "deccan-peninsula",
+      "biogeographic_zone_label": "Deccan Peninsula",
+      "biogeographic_zone_raw": "Deccan Peninsula",
+      "habitat": "Southern tropical dry deciduous forest",
+      "fauna_highlights": "Tiger, Leopard, Gaur, Spotted Deer, Sambar, Bluebull, Barking Deer, Four-horned Antelope, Sloth Bear; Black[#2;]headed Oriole, Blue-tailed Bee-eater, Crested Tree Swift, Purple Sunbird; Termite Hill Gecko, Brahminy Worm Snake, Green Keelback",
+      "flora_highlights": "Bamboo Spp., Terminalia Spp., Pterocarpus Spp., Anogeissus Spp., Cassia Spp.",
+      "best_time_to_visit": "November-June",
+      "access": {
+        "by_air": "Hyderabad (270 km)",
+        "by_rail": "Mancherial (50 km)",
+        "by_road": "Mancherial (50 km)",
+        "by_sea": null
+      },
+      "stay": "Forest rest houses at Mancherial and Eklaspur (Manthani).",
+      "office_address": "Divisional Forest Officer Mancherial",
+      "contact": "Phone: 08736-252093",
+      "centroid": {
+        "lat": 19.13478,
+        "lng": 78.894245
+      },
+      "zones": [],
+      "source_gids": [
+        "552"
+      ],
+      "source_feature_count": 1,
+      "upstream_source": "State Forest Department Data",
+      "slug": "kawal-wildlife-sanctuary"
+    }
+  ],
+  "sample_detail": {
+    "id": "pa-344",
+    "wii_code": "AS02",
+    "name": "Kaziranga National Park Core",
+    "official_name": "Kaziranga NP",
+    "designation": "national_park",
+    "designation_label": "National Park",
+    "raw_categories": [
+      "National Park"
+    ],
+    "state_code": "AS",
+    "state_name": "Assam",
+    "state_slug": "assam",
+    "district": "Golaghat, Sonitpur",
+    "circle": null,
+    "division": null,
+    "census_2011_state_code": "18",
+    "census_2011_district_code": "306",
+    "area_sqkm": 858.98,
+    "area_ha": 1023.38,
+    "established_year": 1974,
+    "notification_no": null,
+    "notification_date": null,
+    "notification_year": null,
+    "biogeographic_zone": "north-east",
+    "biogeographic_zone_label": "North-East",
+    "biogeographic_zone_raw": "North-east",
+    "habitat": "Moist mixed semi-evergreen forest, moist mixed deciduous forest",
+    "fauna_highlights": "One-horned Rhinoceros, Tiger, Wild Buffalo, Eastern Swamp Deer, Leopard, Fishing Cat, Large Indian Civet, Small Indian Civet, Sambar, Barking Deer, Hog Deer, Gaur, Hog Badger, Hoolock Gibbon, Capped Langur, Assamese Macaque, Rhesus Macaque, Sloth Bear, G",
+    "flora_highlights": "Kumbhi, Indian Gooseberry, Elephant Apple",
+    "best_time_to_visit": "November-April",
+    "access": {
+      "by_air": "The distances to Kohora are: Jorhat, 89 km; Nagaon, 96 km; Guwahati, 219 km; Golaghat, 73 km; Bokakhat, 21 km.",
+      "by_rail": "The railhead is Guwahati.",
+      "by_road": "Rowraiah (Jorhat) is the nearest airport (97 km). LGBI Airport (Guwahati) is 239 km away",
+      "by_sea": null
+    },
+    "stay": "Government-run and private lodges",
+    "office_address": "The Director, Kaziranga National Park, P.O. Bokakhat, Golaghat District",
+    "contact": "Phone: 03776-268095 Email: unicornis@sancharnet.in",
+    "centroid": {
+      "lat": 26.678637,
+      "lng": 93.266756
+    },
+    "zones": [],
+    "source_gids": [
+      "344"
+    ],
+    "source_feature_count": 1,
+    "upstream_source": "State Forest Department Data",
+    "slug": "kaziranga-national-park-core"
+  }
+}
