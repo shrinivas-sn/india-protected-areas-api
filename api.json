@@ -4,7 +4,7 @@
   "name": "India Protected Areas & Wildlife Directory API",
   "one_liner": "Free, keyless REST API for India's National Parks and Wildlife Sanctuaries (PM GatiShakti / MoEFCC via Bharatlas, CC0-1.0)",
   "category": "Environment",
-  "repo": null,
+  "repo": "https://github.com/shrinivas-sn/india-protected-areas-api",
   "source": {
     "name": "PM GatiShakti / Ministry of Environment, Forest and Climate Change (MoEFCC) via Bharatlas (gs_wildlife)",
     "url": "https://bharatlas.com/view/gs_wildlife",
@@ -22,12 +22,28 @@
     "storage": "committed-json"
   },
   "deploy": {
-    "portal_url": null,
-    "api_base_url": null,
+    "portal_url": "https://india-protected-areas-api.vercel.app",
+    "api_base_url": "https://india-protected-areas-api.vercel.app",
     "health_path": "/health",
     "warmup_path": "/v1/meta"
   },
-  "routes": [],
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/v1/areas?zone=western-ghats&type=national_park", "base": "api", "kind": "api" },
+    { "path": "/v1/areas/kaziranga-national-park-core", "base": "api", "kind": "api" },
+    { "path": "/v1/states", "base": "api", "kind": "api" },
+    { "path": "/v1/states/KA", "base": "api", "kind": "api" },
+    { "path": "/v1/states/KA/areas?sort_by=area_sqkm&order=desc&limit=5", "base": "api", "kind": "api" },
+    { "path": "/v1/types", "base": "api", "kind": "api" },
+    { "path": "/v1/zones", "base": "api", "kind": "api" },
+    { "path": "/v1/sources", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
   "submission": {
     "terms": [
       "india national parks api",
@@ -35,6 +51,20 @@
       "india protected areas",
       "moefcc gatishakti wildlife"
     ],
-    "targets": []
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": 9713,
+        "row": {
+          "title": "India Protected Areas & Wildlife",
+          "url": "https://india-protected-areas-api.vercel.app/docs",
+          "description": "India National Parks and Wildlife Sanctuaries directory with coordinates and habitats",
+          "category": "Environment",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
   }
 }

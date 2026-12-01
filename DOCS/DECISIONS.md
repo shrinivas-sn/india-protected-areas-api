@@ -47,3 +47,10 @@ Decisions for `india-protected-areas-api`. Written before the code that follows 
   - Protocol checks: `GET /` (`200` JSON or HTML by `Accept`, `CORS *`, `nosniff`), `GET /health` (`200`, `Cache-Control: no-store`), `GET /v1/areas?limit=9999` (`400`), `GET /v1/states/ZZ` (`404`), `GET /v1/missing` (`404` JSON), `GET /__missing_page__` (`404` HTML), plus `9/9` guide API URLs (`200` JSON).
   - Headless Chromium Playwright (`1280x800` desktop & `390x844` mobile) across all 8 routes + 404: `0px` horizontal overflow everywhere, `0` console/page/HTTP errors, interactive flows verified on `/` (`Shravathy pa-662 Area N/A`), `/playground` (`HTTP 200 • 4 ms`), `/guides` navigation, and `/status` (`Operational`, `1` CC0 source row).
 - **Pending (Stage 5+):** Live deployment (Vercel), post-deploy `run-checks.js --stage production` + `prod-site-auditor`, `firecrawl-monitor`, and `public-apis` PR submission (stopped at `prod-audit-passed` per `api-idea-scout` §5).
+
+## 2026-12-01 — Live Deployment & `public-apis` Submission (Stage 5)
+
+- **GitHub & CI:** Created public repo `https://github.com/shrinivas-sn/india-protected-areas-api`, pushed `main`, verified GitHub Actions `ci.yml` (`46629972632`) **PASS**.
+- **Vercel Production (`bom1`):** Deployed via `vercel --prod --yes` (`dpl_6AYFNb38hN2yhqedjzcEwMo5ho4P`) to `https://india-protected-areas-api.vercel.app`.
+- **Live Verification:** `run-checks.js --stage production` **13/14 PASS** (only `gsc-file` deferred awaiting owner Search Console token post-PR merge), `verify-seo.mjs --live https://india-protected-areas-api.vercel.app` (`8` pages, `0 errors, 0 warnings`), and live `prod-site-auditor` HTTP probes (`200`, `CORS *`, `nosniff`, `Cache-Control: no-store` on `/health`, `400`/`404` envelopes, real `404` on unknown portal paths) **PASS**.
+- **`public-apis` Submission:** `run-checks.js --stage pre-pr --target public-apis/public-apis` **8/8 PASS**; opened PR [#9713](https://github.com/public-apis/public-apis/pull/9713) (`shrinivas-sn:add-india-protected-areas-api` -> `public-apis:master`).
