@@ -24,6 +24,11 @@ export const PAGE_META = {
     description:
       'Live /health check, CC0-1.0 source provenance, SHA-256 dataset digest, and coverage counts for 653 Indian protected areas.',
   },
+  '/about': {
+    title: 'About India Protected Areas API — why it exists and who built it',
+    description:
+      'Why the India Protected Areas API exists, who built it, how MoEFCC / Bharatlas records are deduplicated, and how to report issues.',
+  },
 };
 
 export const NOT_FOUND_META = {
