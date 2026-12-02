@@ -35,3 +35,9 @@ npm --prefix frontend run verify:seo
 Code: MIT (see LICENSE). Data: CC0-1.0 Public Domain (https://creativecommons.org/publicdomain/zero/1.0/) with attribution to MoEFCC, PM GatiShakti, WII, DataMeet, and Bharatlas
 
 Attribution: Source: Ministry of Environment, Forest and Climate Change (MoEFCC) & PM GatiShakti (india_sanctuary_nationalpark_final) via Bharatlas / DataMeet (CC0-1.0), incorporating Wildlife Institute of India (WII) PA codes.
+
+<!-- identity:start -->
+## Built by
+
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-protected-areas-api.vercel.app/about).
+<!-- identity:end -->

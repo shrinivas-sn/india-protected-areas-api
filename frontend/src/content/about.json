@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India Protected Areas API exists: India's National Parks and Wildlife Sanctuaries as searchable JSON, who built it, and how to report issues.",
+  "problem": "Lists of India's National Parks and Wildlife Sanctuaries are spread across GIS layers and reports. Developers who need a clean list with state, type and area usually have to process map data first.",
+  "whyBuilt": "I built this API to serve National Parks and Wildlife Sanctuaries, deduplicated and normalised, with one keyless request.",
+  "audiences": [
+    "Developers of travel, wildlife and education apps",
+    "Conservation researchers and students",
+    "Journalists and content writers"
+  ],
+  "howMade": "The data comes from the PM GatiShakti / MoEFCC wildlife layer, published as CC0 public domain through Bharatlas. Duplicate features are merged, and each area keeps a centre point and its area.",
+  "updated": "2026-12-02"
+}
