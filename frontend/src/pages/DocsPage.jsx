@@ -5,6 +5,7 @@ import {
   BHARATLAS_VIEW_URL,
   CC0_URL,
   GATISHAKTI_MIRROR_URL,
+  SCOPE_NOTE,
   WII_COPYRIGHT_URL,
 } from '../content/site.js';
 import { useOrigin } from '../lib/site.jsx';
@@ -190,11 +191,8 @@ export default function DocsPage() {
         </ul>
       </section>
       <section className="panel">
-        <h2>Machine-Readable Specifications</h2>
-        <p>
-          Download the <a href="/openapi.json">OpenAPI 3.1 specification</a> (<code>/openapi.json</code>) or the{' '}
-          <a href="/llms.txt">LLMs index</a> (<code>/llms.txt</code>).
-        </p>
+        <h2>Coverage</h2>
+        <p>{SCOPE_NOTE}</p>
       </section>
     </div>
   );
