@@ -185,3 +185,8 @@ test('SSR renders /about with required sections, mailto links, and footer byline
   assert.ok(footerHtml.includes('href="/about"'), 'footer on / missing /about link');
   assert.equal(footerHtml.split(identity.project.repo).length - 1, 1, 'footer should link repo once');
 });
+
+test('SSR renders /national-parks-list page with H1', () => {
+  const html = renderRoute('/national-parks-list');
+  assert.ok(html.includes('National parks and wildlife sanctuaries in India, state wise'), '/national-parks-list missing H1');
+});

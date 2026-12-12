@@ -74,6 +74,35 @@ fs.writeFileSync(
   'utf8',
 );
 
+const listData = {
+  meta: {
+    attribution: meta.attribution,
+    snapshot_year: meta.snapshot_year,
+    fetched_at: meta.fetched_at,
+    counts: meta.counts,
+  },
+  states,
+  types,
+  areas: areas.map((a) => ({
+    id: a.id,
+    name: a.name,
+    designation: a.designation,
+    designation_label: a.designation_label,
+    state_code: a.state_code,
+    state_name: a.state_name,
+    area_sqkm: a.area_sqkm,
+    established_year: a.established_year,
+    habitat: a.habitat || '',
+    wii_code: a.wii_code || '',
+  })),
+};
+
+fs.writeFileSync(
+  path.join(frontendDir, 'src', 'generated', 'national-parks-list.json'),
+  `${JSON.stringify(listData, null, 2)}\n`,
+  'utf8',
+);
+
 console.log(
   `[snapshot] Wrote ${states.length} states, ${types.length} designations, ${zones.length} zones, ${picked.length} featured areas (${areas.length} total).`,
 );

@@ -9,6 +9,11 @@ export const PAGE_META = {
     description:
       'Endpoint reference, query filters, error envelopes, null-area guarantees, and CC0-1.0 attribution for the /v1 Protected Areas API.',
   },
+  '/national-parks-list': {
+    title: 'National Parks in India List — State Wise (2024 Data)',
+    description:
+      'State-wise list of national parks and wildlife sanctuaries in India from MoEFCC and PM GatiShakti data, with area and habitat. Free.',
+  },
   '/playground': {
     title: 'API Playground — India Protected Areas API',
     description:

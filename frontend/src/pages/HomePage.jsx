@@ -166,7 +166,10 @@ export default function HomePage() {
             {counts.states ?? 36} States and Union Territories, normalized from PM GatiShakti / MoEFCC under CC0-1.0.
           </p>
           <div className="hero-actions">
-            <Link to="/playground" className="btn btn-primary">
+            <Link to="/national-parks-list" className="btn btn-primary">
+              National parks and wildlife sanctuaries in India, state wise
+            </Link>
+            <Link to="/playground" className="btn btn-secondary">
               Open API Playground
             </Link>
             <Link to="/docs" className="btn btn-secondary">
