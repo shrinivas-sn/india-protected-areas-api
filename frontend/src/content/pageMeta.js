@@ -1,8 +1,8 @@
 export const PAGE_META = {
   '/': {
-    title: 'India Protected Areas API — Field Gazette',
+    title: 'India National Parks & Wildlife Sanctuaries API, Free',
     description:
-      'Free, keyless REST API for 653 Indian National Parks and Wildlife Sanctuaries across 36 States/UTs with WII codes and habitats.',
+      "Free, keyless API listing India's national parks and wildlife sanctuaries by state, with area, habitat and WII codes. JSON, no API key.",
   },
   '/docs': {
     title: 'API Docs — India Protected Areas API',

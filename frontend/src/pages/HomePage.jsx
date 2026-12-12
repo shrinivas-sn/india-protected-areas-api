@@ -160,7 +160,7 @@ export default function HomePage() {
     <div className="container page-stack">
       <section className="gazette-masthead">
         <div className="masthead-copy">
-          <h1>India Protected Areas &amp; Wildlife Directory API</h1>
+          <h1>India National Parks and Wildlife Sanctuaries API</h1>
           <p className="hero-lead">
             Keyless JSON directory of India&apos;s {counts.areas ?? 653} National Parks and Wildlife Sanctuaries across{' '}
             {counts.states ?? 36} States and Union Territories, normalized from PM GatiShakti / MoEFCC under CC0-1.0.
