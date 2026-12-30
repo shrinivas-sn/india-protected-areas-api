@@ -54,7 +54,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
-        "pr": 9713,
+        "pr": null,
         "row": {
           "title": "India Protected Areas & Wildlife",
           "url": "https://india-protected-areas-api.vercel.app/docs",
