@@ -797,3 +797,6 @@ code {
   :where(button, select, input:not([type='checkbox'], [type='radio']), nav a, header a) { min-height: 24px; }
   :where(nav a, header a) { display: inline-flex; align-items: center; }
 }
+
+/* Long commands scroll inside their own box on a phone. */
+pre { overflow-x: auto; max-width: 100%; }
